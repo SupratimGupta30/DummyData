@@ -1,0 +1,4010 @@
+{
+    "employees": [
+        {
+            "name": "Tammy Hess",
+            "repositories": [
+                {
+                    "repository_name": "tammyhess_data-visualization_1",
+                    "description": "Sample project 1 for Tammy Hess",
+                    "commits": [
+                        {
+                            "commit_id": "467aee48473edb58",
+                            "message": "Updated documentation",
+                            "date": "2024-11-24 07:12:36"
+                        },
+                        {
+                            "commit_id": "76903566767618f7",
+                            "message": "Updated documentation",
+                            "date": "2024-10-30 07:12:36"
+                        },
+                        {
+                            "commit_id": "f1c9106cf000f7a2",
+                            "message": "Fixed bug",
+                            "date": "2025-04-26 07:12:36"
+                        },
+                        {
+                            "commit_id": "2936976d218392a1",
+                            "message": "Refactored code",
+                            "date": "2025-05-07 07:12:36"
+                        },
+                        {
+                            "commit_id": "e3c088fb6c5949eb",
+                            "message": "Improved performance",
+                            "date": "2025-08-19 07:12:36"
+                        },
+                        {
+                            "commit_id": "9ab344a3272b8ae6",
+                            "message": "Improved performance",
+                            "date": "2025-05-26 07:12:36"
+                        },
+                        {
+                            "commit_id": "6d54e22622f63140",
+                            "message": "Fixed bug",
+                            "date": "2025-09-14 07:12:36"
+                        },
+                        {
+                            "commit_id": "a89516d9fbe9f5a8",
+                            "message": "Updated documentation",
+                            "date": "2025-05-29 07:12:36"
+                        },
+                        {
+                            "commit_id": "1c2b6ae2bff79b0d",
+                            "message": "Added new feature",
+                            "date": "2025-01-02 07:12:36"
+                        },
+                        {
+                            "commit_id": "787ff5b63e573a4",
+                            "message": "Added new feature",
+                            "date": "2025-05-17 07:12:36"
+                        }
+                    ]
+                },
+                {
+                    "repository_name": "tammyhess_data-visualization_2",
+                    "description": "Sample project 2 for Tammy Hess",
+                    "commits": [
+                        {
+                            "commit_id": "e888656876f303dc",
+                            "message": "Improved performance",
+                            "date": "2024-12-15 07:12:36"
+                        },
+                        {
+                            "commit_id": "4a7586dff3ae027d",
+                            "message": "Initial commit",
+                            "date": "2025-02-24 07:12:36"
+                        },
+                        {
+                            "commit_id": "80cb0c610f2c9e3a",
+                            "message": "Improved performance",
+                            "date": "2025-03-30 07:12:36"
+                        },
+                        {
+                            "commit_id": "56a6169a09b2338c",
+                            "message": "Fixed bug",
+                            "date": "2024-10-21 07:12:36"
+                        },
+                        {
+                            "commit_id": "ce1f646cc1e83b66",
+                            "message": "Fixed bug",
+                            "date": "2025-08-31 07:12:36"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Paul Tate",
+            "repositories": [
+                {
+                    "repository_name": "paultate_api-service_1",
+                    "description": "Sample project 1 for Paul Tate",
+                    "commits": [
+                        {
+                            "commit_id": "fdfb226aa3c72951",
+                            "message": "Improved performance",
+                            "date": "2025-01-07 07:12:36"
+                        },
+                        {
+                            "commit_id": "2401719e645d01d7",
+                            "message": "Added new feature",
+                            "date": "2024-12-13 07:12:36"
+                        },
+                        {
+                            "commit_id": "e0cf8b180cecc8f4",
+                            "message": "Added new feature",
+                            "date": "2025-08-15 07:12:36"
+                        },
+                        {
+                            "commit_id": "268bd85550905fe6",
+                            "message": "Fixed bug",
+                            "date": "2025-02-26 07:12:36"
+                        },
+                        {
+                            "commit_id": "59d0a7b180fe27b8",
+                            "message": "Refactored code",
+                            "date": "2024-11-09 07:12:36"
+                        },
+                        {
+                            "commit_id": "7591cae06fc73221",
+                            "message": "Initial commit",
+                            "date": "2024-11-20 07:12:36"
+                        },
+                        {
+                            "commit_id": "353b85c7526733c8",
+                            "message": "Refactored code",
+                            "date": "2024-11-27 07:12:36"
+                        }
+                    ]
+                },
+                {
+                    "repository_name": "paultate_mobile-app_2",
+                    "description": "Sample project 2 for Paul Tate",
+                    "commits": [
+                        {
+                            "commit_id": "87ac87f86a5d17b1",
+                            "message": "Initial commit",
+                            "date": "2025-02-24 07:12:36"
+                        },
+                        {
+                            "commit_id": "51ebebc45003c803",
+                            "message": "Initial commit",
+                            "date": "2025-07-30 07:12:36"
+                        },
+                        {
+                            "commit_id": "25116242d46eedba",
+                            "message": "Added new feature",
+                            "date": "2025-01-30 07:12:36"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Emily Delacruz",
+            "repositories": [
+                {
+                    "repository_name": "emilydelacruz_mobile-app_1",
+                    "description": "Sample project 1 for Emily Delacruz",
+                    "commits": [
+                        {
+                            "commit_id": "cce593529cee3706",
+                            "message": "Updated documentation",
+                            "date": "2025-03-20 07:12:36"
+                        },
+                        {
+                            "commit_id": "d9dd91206ed0bbc2",
+                            "message": "Fixed bug",
+                            "date": "2025-01-25 07:12:36"
+                        },
+                        {
+                            "commit_id": "e84dc6cd5129806f",
+                            "message": "Added new feature",
+                            "date": "2025-01-07 07:12:36"
+                        },
+                        {
+                            "commit_id": "d54364145385d30f",
+                            "message": "Updated documentation",
+                            "date": "2024-12-28 07:12:36"
+                        },
+                        {
+                            "commit_id": "25d2510fe79429b1",
+                            "message": "Fixed bug",
+                            "date": "2025-08-28 07:12:36"
+                        },
+                        {
+                            "commit_id": "d2a38fbdc8d13b75",
+                            "message": "Fixed bug",
+                            "date": "2024-12-28 07:12:36"
+                        },
+                        {
+                            "commit_id": "ba5e6733d04a6587",
+                            "message": "Improved performance",
+                            "date": "2024-12-04 07:12:36"
+                        },
+                        {
+                            "commit_id": "73b44c07af1264cc",
+                            "message": "Updated documentation",
+                            "date": "2025-01-24 07:12:36"
+                        },
+                        {
+                            "commit_id": "bf740d7fb41f269e",
+                            "message": "Fixed bug",
+                            "date": "2024-12-23 07:12:36"
+                        }
+                    ]
+                },
+                {
+                    "repository_name": "emilydelacruz_api-service_2",
+                    "description": "Sample project 2 for Emily Delacruz",
+                    "commits": [
+                        {
+                            "commit_id": "6c9ee0e8af9e170b",
+                            "message": "Initial commit",
+                            "date": "2025-01-02 07:12:36"
+                        },
+                        {
+                            "commit_id": "f8712dc1778a6868",
+                            "message": "Initial commit",
+                            "date": "2025-08-14 07:12:36"
+                        },
+                        {
+                            "commit_id": "b4a81e397b3f035e",
+                            "message": "Improved performance",
+                            "date": "2025-08-12 07:12:36"
+                        }
+                    ]
+                },
+                {
+                    "repository_name": "emilydelacruz_data-visualization_3",
+                    "description": "Sample project 3 for Emily Delacruz",
+                    "commits": [
+                        {
+                            "commit_id": "1b20dd8c632e0557",
+                            "message": "Improved performance",
+                            "date": "2025-04-22 07:12:36"
+                        },
+                        {
+                            "commit_id": "327fbd55e82fc942",
+                            "message": "Added new feature",
+                            "date": "2025-05-21 07:12:36"
+                        },
+                        {
+                            "commit_id": "a21568b40f3b2c7d",
+                            "message": "Refactored code",
+                            "date": "2025-02-09 07:12:36"
+                        },
+                        {
+                            "commit_id": "8601d957a4d66a99",
+                            "message": "Fixed bug",
+                            "date": "2025-07-13 07:12:36"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Jessica Barker",
+            "repositories": [
+                {
+                    "repository_name": "jessicabarker_webapp_1",
+                    "description": "Sample project 1 for Jessica Barker",
+                    "commits": [
+                        {
+                            "commit_id": "e69f7e5739d6d0b0",
+                            "message": "Updated documentation",
+                            "date": "2024-12-10 07:12:36"
+                        },
+                        {
+                            "commit_id": "8e6dad87c852f53a",
+                            "message": "Fixed bug",
+                            "date": "2025-05-18 07:12:36"
+                        },
+                        {
+                            "commit_id": "8d228dfaee292418",
+                            "message": "Fixed bug",
+                            "date": "2025-06-13 07:12:36"
+                        },
+                        {
+                            "commit_id": "9d53faf628bdb259",
+                            "message": "Added new feature",
+                            "date": "2024-10-21 07:12:36"
+                        },
+                        {
+                            "commit_id": "ef1878e2e4dd58b9",
+                            "message": "Fixed bug",
+                            "date": "2025-07-13 07:12:36"
+                        },
+                        {
+                            "commit_id": "4003005c8770d094",
+                            "message": "Fixed bug",
+                            "date": "2025-04-03 07:12:36"
+                        },
+                        {
+                            "commit_id": "383761fcfd779c32",
+                            "message": "Fixed bug",
+                            "date": "2025-04-10 07:12:36"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Victoria Bridges",
+            "repositories": [
+                {
+                    "repository_name": "victoriabridges_machine-learning_1",
+                    "description": "Sample project 1 for Victoria Bridges",
+                    "commits": [
+                        {
+                            "commit_id": "3b2b985f69d81795",
+                            "message": "Fixed bug",
+                            "date": "2025-07-26 07:12:36"
+                        },
+                        {
+                            "commit_id": "1d6af3df1652850b",
+                            "message": "Improved performance",
+                            "date": "2025-05-06 07:12:36"
+                        },
+                        {
+                            "commit_id": "f4753477d182fb67",
+                            "message": "Updated documentation",
+                            "date": "2025-09-06 07:12:36"
+                        },
+                        {
+                            "commit_id": "f7cc3d637a8b58",
+                            "message": "Added new feature",
+                            "date": "2024-12-26 07:12:36"
+                        },
+                        {
+                            "commit_id": "18ba9ae027220cba",
+                            "message": "Added new feature",
+                            "date": "2025-08-16 07:12:36"
+                        },
+                        {
+                            "commit_id": "750ec8a91c67627c",
+                            "message": "Fixed bug",
+                            "date": "2025-02-07 07:12:36"
+                        },
+                        {
+                            "commit_id": "afcd62860c6dae6f",
+                            "message": "Updated documentation",
+                            "date": "2025-08-05 07:12:36"
+                        },
+                        {
+                            "commit_id": "4132494455518577",
+                            "message": "Added new feature",
+                            "date": "2025-06-25 07:12:36"
+                        },
+                        {
+                            "commit_id": "52dc605ec14cbb07",
+                            "message": "Improved performance",
+                            "date": "2025-05-05 07:12:36"
+                        },
+                        {
+                            "commit_id": "5d98ec010f501367",
+                            "message": "Fixed bug",
+                            "date": "2025-08-09 07:12:36"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Robert Rodriguez",
+            "repositories": [
+                {
+                    "repository_name": "robertrodriguez_mobile-app_1",
+                    "description": "Sample project 1 for Robert Rodriguez",
+                    "commits": [
+                        {
+                            "commit_id": "cc430a47779da148",
+                            "message": "Refactored code",
+                            "date": "2025-04-26 07:12:36"
+                        },
+                        {
+                            "commit_id": "5c426fb4d8b1ac20",
+                            "message": "Refactored code",
+                            "date": "2025-02-25 07:12:36"
+                        },
+                        {
+                            "commit_id": "2ea37a64146e12d7",
+                            "message": "Fixed bug",
+                            "date": "2025-03-03 07:12:36"
+                        },
+                        {
+                            "commit_id": "c7f8494e3a4c2b7f",
+                            "message": "Improved performance",
+                            "date": "2025-02-22 07:12:36"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "John Castro",
+            "repositories": [
+                {
+                    "repository_name": "johncastro_data-visualization_1",
+                    "description": "Sample project 1 for John Castro",
+                    "commits": [
+                        {
+                            "commit_id": "a873e316535ec3df",
+                            "message": "Refactored code",
+                            "date": "2025-06-14 07:12:36"
+                        },
+                        {
+                            "commit_id": "7834087a1f218929",
+                            "message": "Improved performance",
+                            "date": "2024-10-12 07:12:36"
+                        },
+                        {
+                            "commit_id": "36eb3f30c73546ae",
+                            "message": "Added new feature",
+                            "date": "2024-10-30 07:12:36"
+                        }
+                    ]
+                },
+                {
+                    "repository_name": "johncastro_webapp_2",
+                    "description": "Sample project 2 for John Castro",
+                    "commits": [
+                        {
+                            "commit_id": "eece392cc2040ee4",
+                            "message": "Initial commit",
+                            "date": "2025-05-13 07:12:36"
+                        },
+                        {
+                            "commit_id": "5b61174918a1d222",
+                            "message": "Updated documentation",
+                            "date": "2025-08-02 07:12:36"
+                        },
+                        {
+                            "commit_id": "2098d6a25028be44",
+                            "message": "Updated documentation",
+                            "date": "2025-02-14 07:12:36"
+                        },
+                        {
+                            "commit_id": "8ff07de4bc55f5c3",
+                            "message": "Improved performance",
+                            "date": "2024-10-07 07:12:36"
+                        },
+                        {
+                            "commit_id": "8acdb94c34396f02",
+                            "message": "Added new feature",
+                            "date": "2025-08-20 07:12:36"
+                        },
+                        {
+                            "commit_id": "c81bb5442184662",
+                            "message": "Improved performance",
+                            "date": "2025-05-28 07:12:36"
+                        },
+                        {
+                            "commit_id": "976189accf63c421",
+                            "message": "Fixed bug",
+                            "date": "2025-08-14 07:12:36"
+                        },
+                        {
+                            "commit_id": "249d8fe0d84338a6",
+                            "message": "Refactored code",
+                            "date": "2025-01-30 07:12:36"
+                        }
+                    ]
+                },
+                {
+                    "repository_name": "johncastro_data-visualization_3",
+                    "description": "Sample project 3 for John Castro",
+                    "commits": [
+                        {
+                            "commit_id": "77f13db35793857",
+                            "message": "Fixed bug",
+                            "date": "2025-07-13 07:12:36"
+                        },
+                        {
+                            "commit_id": "12e361d0c2b401a8",
+                            "message": "Refactored code",
+                            "date": "2024-11-28 07:12:36"
+                        },
+                        {
+                            "commit_id": "6a5eaa2c63bb0e66",
+                            "message": "Initial commit",
+                            "date": "2025-06-18 07:12:36"
+                        },
+                        {
+                            "commit_id": "616590a7b7e45e17",
+                            "message": "Added new feature",
+                            "date": "2025-09-10 07:12:36"
+                        },
+                        {
+                            "commit_id": "15959dcde5dc9b49",
+                            "message": "Initial commit",
+                            "date": "2025-06-25 07:12:36"
+                        },
+                        {
+                            "commit_id": "84dcf1158ad9d807",
+                            "message": "Fixed bug",
+                            "date": "2025-07-28 07:12:36"
+                        },
+                        {
+                            "commit_id": "3463ee5ec9a875e5",
+                            "message": "Added new feature",
+                            "date": "2025-08-21 07:12:36"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Jessica Ramos",
+            "repositories": [
+                {
+                    "repository_name": "jessicaramos_mobile-app_1",
+                    "description": "Sample project 1 for Jessica Ramos",
+                    "commits": [
+                        {
+                            "commit_id": "19347b05b9cf9d10",
+                            "message": "Added new feature",
+                            "date": "2024-10-07 07:12:36"
+                        },
+                        {
+                            "commit_id": "5843b095415d5122",
+                            "message": "Updated documentation",
+                            "date": "2025-05-30 07:12:36"
+                        },
+                        {
+                            "commit_id": "3a9d0c71ff4523d0",
+                            "message": "Updated documentation",
+                            "date": "2024-12-20 07:12:36"
+                        },
+                        {
+                            "commit_id": "ae0a7a4255ea2dd0",
+                            "message": "Added new feature",
+                            "date": "2025-04-03 07:12:36"
+                        },
+                        {
+                            "commit_id": "cd56380538af0d0b",
+                            "message": "Added new feature",
+                            "date": "2025-01-16 07:12:36"
+                        },
+                        {
+                            "commit_id": "6692608cbfc0395d",
+                            "message": "Added new feature",
+                            "date": "2024-12-28 07:12:36"
+                        },
+                        {
+                            "commit_id": "bdc6aed59d20b74f",
+                            "message": "Refactored code",
+                            "date": "2025-04-23 07:12:36"
+                        },
+                        {
+                            "commit_id": "a8ce3e7f58d78ffc",
+                            "message": "Updated documentation",
+                            "date": "2025-02-26 07:12:36"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Miguel Lane",
+            "repositories": [
+                {
+                    "repository_name": "miguellane_webapp_1",
+                    "description": "Sample project 1 for Miguel Lane",
+                    "commits": [
+                        {
+                            "commit_id": "fb0c039a0de240e8",
+                            "message": "Improved performance",
+                            "date": "2024-10-19 07:12:36"
+                        },
+                        {
+                            "commit_id": "b3f9b53c83429a4e",
+                            "message": "Added new feature",
+                            "date": "2025-03-03 07:12:36"
+                        },
+                        {
+                            "commit_id": "bb8c09ab3eb2f574",
+                            "message": "Improved performance",
+                            "date": "2025-03-09 07:12:36"
+                        },
+                        {
+                            "commit_id": "8e0124cd6806e3ec",
+                            "message": "Initial commit",
+                            "date": "2024-10-03 07:12:36"
+                        },
+                        {
+                            "commit_id": "ed8f3b4bdf6d23a9",
+                            "message": "Improved performance",
+                            "date": "2025-06-12 07:12:36"
+                        },
+                        {
+                            "commit_id": "1ded6d78fe17f92f",
+                            "message": "Improved performance",
+                            "date": "2024-09-17 07:12:36"
+                        },
+                        {
+                            "commit_id": "80c980196ca1f598",
+                            "message": "Refactored code",
+                            "date": "2024-10-29 07:12:36"
+                        },
+                        {
+                            "commit_id": "727aa5b1ea6add6b",
+                            "message": "Updated documentation",
+                            "date": "2025-06-30 07:12:36"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Dustin Lindsey",
+            "repositories": [
+                {
+                    "repository_name": "dustinlindsey_webapp_1",
+                    "description": "Sample project 1 for Dustin Lindsey",
+                    "commits": [
+                        {
+                            "commit_id": "beeb0fabf602b5ab",
+                            "message": "Added new feature",
+                            "date": "2025-01-16 07:12:36"
+                        },
+                        {
+                            "commit_id": "c05e2b63682bdbd9",
+                            "message": "Updated documentation",
+                            "date": "2025-03-16 07:12:36"
+                        },
+                        {
+                            "commit_id": "48fe227d62267e90",
+                            "message": "Added new feature",
+                            "date": "2024-11-23 07:12:36"
+                        },
+                        {
+                            "commit_id": "823a688c470d7814",
+                            "message": "Fixed bug",
+                            "date": "2025-04-01 07:12:36"
+                        },
+                        {
+                            "commit_id": "de787dfddcdda12d",
+                            "message": "Refactored code",
+                            "date": "2024-10-30 07:12:36"
+                        },
+                        {
+                            "commit_id": "80123f5bbe97d3cd",
+                            "message": "Improved performance",
+                            "date": "2024-12-06 07:12:36"
+                        },
+                        {
+                            "commit_id": "bbe75a221320f29e",
+                            "message": "Initial commit",
+                            "date": "2024-10-01 07:12:36"
+                        },
+                        {
+                            "commit_id": "7369bf5321c6c6ca",
+                            "message": "Initial commit",
+                            "date": "2025-01-07 07:12:36"
+                        },
+                        {
+                            "commit_id": "7a8a859bd5de94d1",
+                            "message": "Improved performance",
+                            "date": "2025-03-03 07:12:36"
+                        },
+                        {
+                            "commit_id": "e11bc7ce757a0bae",
+                            "message": "Fixed bug",
+                            "date": "2025-04-27 07:12:36"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Joshua Jackson",
+            "repositories": [
+                {
+                    "repository_name": "joshuajackson_webapp_1",
+                    "description": "Sample project 1 for Joshua Jackson",
+                    "commits": [
+                        {
+                            "commit_id": "8b86e0016fb4bdea",
+                            "message": "Improved performance",
+                            "date": "2024-12-29 07:12:36"
+                        },
+                        {
+                            "commit_id": "fb5ca5f8ec53de82",
+                            "message": "Added new feature",
+                            "date": "2025-06-18 07:12:36"
+                        },
+                        {
+                            "commit_id": "f3e768d4fc334e78",
+                            "message": "Fixed bug",
+                            "date": "2025-01-24 07:12:36"
+                        },
+                        {
+                            "commit_id": "a1d63f42de4f67c0",
+                            "message": "Updated documentation",
+                            "date": "2024-10-05 07:12:36"
+                        },
+                        {
+                            "commit_id": "ec3820e6c0ceecf4",
+                            "message": "Improved performance",
+                            "date": "2025-07-05 07:12:36"
+                        },
+                        {
+                            "commit_id": "aca63c9297d26d33",
+                            "message": "Added new feature",
+                            "date": "2025-08-19 07:12:36"
+                        },
+                        {
+                            "commit_id": "a29bae5dad1e927e",
+                            "message": "Improved performance",
+                            "date": "2025-03-21 07:12:36"
+                        },
+                        {
+                            "commit_id": "97d8c6dac0965028",
+                            "message": "Fixed bug",
+                            "date": "2025-04-10 07:12:36"
+                        },
+                        {
+                            "commit_id": "c575571cc7783c20",
+                            "message": "Added new feature",
+                            "date": "2025-03-11 07:12:36"
+                        },
+                        {
+                            "commit_id": "21d929f98c8c78f9",
+                            "message": "Refactored code",
+                            "date": "2025-06-26 07:12:36"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Jerry Hess",
+            "repositories": [
+                {
+                    "repository_name": "jerryhess_mobile-app_1",
+                    "description": "Sample project 1 for Jerry Hess",
+                    "commits": [
+                        {
+                            "commit_id": "ac3a43f99cba13c5",
+                            "message": "Improved performance",
+                            "date": "2025-01-24 07:12:36"
+                        },
+                        {
+                            "commit_id": "3d364ff8bee61f31",
+                            "message": "Refactored code",
+                            "date": "2025-03-17 07:12:36"
+                        },
+                        {
+                            "commit_id": "95d73b3317996f23",
+                            "message": "Fixed bug",
+                            "date": "2025-08-08 07:12:36"
+                        }
+                    ]
+                },
+                {
+                    "repository_name": "jerryhess_machine-learning_2",
+                    "description": "Sample project 2 for Jerry Hess",
+                    "commits": [
+                        {
+                            "commit_id": "7e44f1cecdd5f88b",
+                            "message": "Refactored code",
+                            "date": "2024-12-07 07:12:36"
+                        },
+                        {
+                            "commit_id": "9fcd2a230771ca00",
+                            "message": "Initial commit",
+                            "date": "2025-01-06 07:12:36"
+                        },
+                        {
+                            "commit_id": "1a534d0cff39dad5",
+                            "message": "Fixed bug",
+                            "date": "2025-03-23 07:12:36"
+                        },
+                        {
+                            "commit_id": "fdc63ea4624e3c1a",
+                            "message": "Updated documentation",
+                            "date": "2024-12-06 07:12:36"
+                        },
+                        {
+                            "commit_id": "f7df63ab29b46881",
+                            "message": "Updated documentation",
+                            "date": "2025-07-17 07:12:36"
+                        },
+                        {
+                            "commit_id": "f72942508e5c4b07",
+                            "message": "Initial commit",
+                            "date": "2024-10-16 07:12:36"
+                        },
+                        {
+                            "commit_id": "ee0cdbe0eb389f0",
+                            "message": "Fixed bug",
+                            "date": "2024-12-18 07:12:36"
+                        },
+                        {
+                            "commit_id": "88629e4ea768c3ae",
+                            "message": "Improved performance",
+                            "date": "2025-06-27 07:12:36"
+                        },
+                        {
+                            "commit_id": "c5f8d2be245522b",
+                            "message": "Fixed bug",
+                            "date": "2024-12-11 07:12:36"
+                        },
+                        {
+                            "commit_id": "29b025f5cd6ec50d",
+                            "message": "Improved performance",
+                            "date": "2025-04-24 07:12:36"
+                        }
+                    ]
+                },
+                {
+                    "repository_name": "jerryhess_machine-learning_3",
+                    "description": "Sample project 3 for Jerry Hess",
+                    "commits": [
+                        {
+                            "commit_id": "3161f0f374396f9f",
+                            "message": "Improved performance",
+                            "date": "2025-08-19 07:12:36"
+                        },
+                        {
+                            "commit_id": "edf30086f5b7d03c",
+                            "message": "Fixed bug",
+                            "date": "2025-08-30 07:12:36"
+                        },
+                        {
+                            "commit_id": "4b23b8eb32fbf817",
+                            "message": "Improved performance",
+                            "date": "2025-03-29 07:12:36"
+                        },
+                        {
+                            "commit_id": "ee5001f0327efa4c",
+                            "message": "Added new feature",
+                            "date": "2025-01-11 07:12:36"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Colleen Jacobson",
+            "repositories": [
+                {
+                    "repository_name": "colleenjacobson_mobile-app_1",
+                    "description": "Sample project 1 for Colleen Jacobson",
+                    "commits": [
+                        {
+                            "commit_id": "c79fff18b66ca443",
+                            "message": "Updated documentation",
+                            "date": "2025-01-14 07:12:36"
+                        },
+                        {
+                            "commit_id": "f8508461eb0a87df",
+                            "message": "Added new feature",
+                            "date": "2025-02-01 07:12:36"
+                        },
+                        {
+                            "commit_id": "4f01b5896aa4a521",
+                            "message": "Refactored code",
+                            "date": "2025-06-08 07:12:36"
+                        },
+                        {
+                            "commit_id": "9bf2eec6e149921d",
+                            "message": "Initial commit",
+                            "date": "2024-12-07 07:12:36"
+                        },
+                        {
+                            "commit_id": "c9580f148f711d54",
+                            "message": "Added new feature",
+                            "date": "2025-07-21 07:12:36"
+                        },
+                        {
+                            "commit_id": "4fb132706477b320",
+                            "message": "Fixed bug",
+                            "date": "2025-07-25 07:12:36"
+                        },
+                        {
+                            "commit_id": "c856f6b0d475d307",
+                            "message": "Fixed bug",
+                            "date": "2025-09-14 07:12:36"
+                        },
+                        {
+                            "commit_id": "fa31f77388fb121f",
+                            "message": "Improved performance",
+                            "date": "2024-11-02 07:12:36"
+                        },
+                        {
+                            "commit_id": "26884845c18451bb",
+                            "message": "Initial commit",
+                            "date": "2025-07-24 07:12:36"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Maria Hernandez",
+            "repositories": [
+                {
+                    "repository_name": "mariahernandez_data-visualization_1",
+                    "description": "Sample project 1 for Maria Hernandez",
+                    "commits": [
+                        {
+                            "commit_id": "5a8b04d6e0b2d931",
+                            "message": "Refactored code",
+                            "date": "2025-03-07 07:12:36"
+                        },
+                        {
+                            "commit_id": "38e3a4cb825f3c79",
+                            "message": "Initial commit",
+                            "date": "2024-12-31 07:12:36"
+                        },
+                        {
+                            "commit_id": "fc979ee86be95869",
+                            "message": "Added new feature",
+                            "date": "2025-02-20 07:12:36"
+                        },
+                        {
+                            "commit_id": "42fe6225a3bc996a",
+                            "message": "Fixed bug",
+                            "date": "2025-04-10 07:12:36"
+                        },
+                        {
+                            "commit_id": "368505f58fbd00b2",
+                            "message": "Added new feature",
+                            "date": "2025-02-10 07:12:36"
+                        },
+                        {
+                            "commit_id": "852048b9497a79d7",
+                            "message": "Added new feature",
+                            "date": "2025-04-15 07:12:36"
+                        },
+                        {
+                            "commit_id": "e85a630876b8e893",
+                            "message": "Refactored code",
+                            "date": "2025-01-19 07:12:36"
+                        },
+                        {
+                            "commit_id": "1da0216143651c4a",
+                            "message": "Refactored code",
+                            "date": "2024-10-17 07:12:36"
+                        },
+                        {
+                            "commit_id": "44037363306281f3",
+                            "message": "Fixed bug",
+                            "date": "2025-03-03 07:12:36"
+                        }
+                    ]
+                },
+                {
+                    "repository_name": "mariahernandez_data-visualization_2",
+                    "description": "Sample project 2 for Maria Hernandez",
+                    "commits": [
+                        {
+                            "commit_id": "8f3f7b1e1f4cfce2",
+                            "message": "Added new feature",
+                            "date": "2025-01-13 07:12:36"
+                        },
+                        {
+                            "commit_id": "cf2f8ab8b10afb4d",
+                            "message": "Added new feature",
+                            "date": "2024-11-11 07:12:36"
+                        },
+                        {
+                            "commit_id": "51921b511388c54",
+                            "message": "Improved performance",
+                            "date": "2025-01-24 07:12:36"
+                        },
+                        {
+                            "commit_id": "6e398772f5c564c5",
+                            "message": "Refactored code",
+                            "date": "2024-12-25 07:12:36"
+                        },
+                        {
+                            "commit_id": "fdb2259d99e324e",
+                            "message": "Initial commit",
+                            "date": "2025-01-07 07:12:36"
+                        },
+                        {
+                            "commit_id": "24e27a19141fe3b1",
+                            "message": "Improved performance",
+                            "date": "2025-04-13 07:12:36"
+                        },
+                        {
+                            "commit_id": "4c78968a2aaf65bb",
+                            "message": "Improved performance",
+                            "date": "2024-10-08 07:12:36"
+                        },
+                        {
+                            "commit_id": "fecce6a6019921c7",
+                            "message": "Added new feature",
+                            "date": "2025-06-08 07:12:36"
+                        },
+                        {
+                            "commit_id": "61b09aab1215c76c",
+                            "message": "Added new feature",
+                            "date": "2025-03-06 07:12:36"
+                        },
+                        {
+                            "commit_id": "dbbde2288e2d4a34",
+                            "message": "Fixed bug",
+                            "date": "2025-05-05 07:12:36"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Valerie Lawrence",
+            "repositories": [
+                {
+                    "repository_name": "valerielawrence_machine-learning_1",
+                    "description": "Sample project 1 for Valerie Lawrence",
+                    "commits": [
+                        {
+                            "commit_id": "b52a28e771994fc3",
+                            "message": "Added new feature",
+                            "date": "2025-05-31 07:12:36"
+                        },
+                        {
+                            "commit_id": "b36847a66c6e22d5",
+                            "message": "Updated documentation",
+                            "date": "2025-04-24 07:12:36"
+                        },
+                        {
+                            "commit_id": "a38d525cacb4885a",
+                            "message": "Fixed bug",
+                            "date": "2025-06-04 07:12:36"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Gerald Luna",
+            "repositories": [
+                {
+                    "repository_name": "geraldluna_data-visualization_1",
+                    "description": "Sample project 1 for Gerald Luna",
+                    "commits": [
+                        {
+                            "commit_id": "3e70e98c3aacb3d9",
+                            "message": "Fixed bug",
+                            "date": "2025-01-02 07:12:36"
+                        },
+                        {
+                            "commit_id": "ec64397e697d00a4",
+                            "message": "Improved performance",
+                            "date": "2024-10-02 07:12:36"
+                        },
+                        {
+                            "commit_id": "f093ef43f6152225",
+                            "message": "Added new feature",
+                            "date": "2024-10-07 07:12:36"
+                        },
+                        {
+                            "commit_id": "d8f8eeca9ab3ef9b",
+                            "message": "Added new feature",
+                            "date": "2025-08-02 07:12:36"
+                        },
+                        {
+                            "commit_id": "6ca495c2cc9b74d1",
+                            "message": "Added new feature",
+                            "date": "2025-08-23 07:12:36"
+                        },
+                        {
+                            "commit_id": "578695f2a66352dd",
+                            "message": "Refactored code",
+                            "date": "2025-06-13 07:12:36"
+                        }
+                    ]
+                },
+                {
+                    "repository_name": "geraldluna_api-service_2",
+                    "description": "Sample project 2 for Gerald Luna",
+                    "commits": [
+                        {
+                            "commit_id": "64734888a28ca419",
+                            "message": "Refactored code",
+                            "date": "2025-07-25 07:12:36"
+                        },
+                        {
+                            "commit_id": "4e7b67be836a3914",
+                            "message": "Updated documentation",
+                            "date": "2025-03-20 07:12:36"
+                        },
+                        {
+                            "commit_id": "39c25543f4a0911c",
+                            "message": "Added new feature",
+                            "date": "2025-03-13 07:12:36"
+                        },
+                        {
+                            "commit_id": "9f4251d790192014",
+                            "message": "Improved performance",
+                            "date": "2025-02-26 07:12:36"
+                        },
+                        {
+                            "commit_id": "b2d3b549699e8031",
+                            "message": "Refactored code",
+                            "date": "2024-10-30 07:12:36"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Dawn Kelley",
+            "repositories": [
+                {
+                    "repository_name": "dawnkelley_api-service_1",
+                    "description": "Sample project 1 for Dawn Kelley",
+                    "commits": [
+                        {
+                            "commit_id": "ca42fcba87a18bee",
+                            "message": "Added new feature",
+                            "date": "2025-01-10 07:12:36"
+                        },
+                        {
+                            "commit_id": "58b4e414189febd",
+                            "message": "Added new feature",
+                            "date": "2025-09-03 07:12:36"
+                        },
+                        {
+                            "commit_id": "c12d5d3821c46d5",
+                            "message": "Updated documentation",
+                            "date": "2025-01-14 07:12:36"
+                        },
+                        {
+                            "commit_id": "d19de0f247c7c158",
+                            "message": "Initial commit",
+                            "date": "2025-05-14 07:12:36"
+                        },
+                        {
+                            "commit_id": "eb6d3a08b3cd956",
+                            "message": "Refactored code",
+                            "date": "2024-10-28 07:12:36"
+                        },
+                        {
+                            "commit_id": "5dd4dbf525c0f6b7",
+                            "message": "Refactored code",
+                            "date": "2025-06-03 07:12:36"
+                        },
+                        {
+                            "commit_id": "27c7f949b4085373",
+                            "message": "Fixed bug",
+                            "date": "2024-10-18 07:12:36"
+                        },
+                        {
+                            "commit_id": "38fd23316b72e79",
+                            "message": "Fixed bug",
+                            "date": "2025-07-31 07:12:36"
+                        },
+                        {
+                            "commit_id": "fe148758a3368701",
+                            "message": "Added new feature",
+                            "date": "2025-04-27 07:12:36"
+                        }
+                    ]
+                },
+                {
+                    "repository_name": "dawnkelley_mobile-app_2",
+                    "description": "Sample project 2 for Dawn Kelley",
+                    "commits": [
+                        {
+                            "commit_id": "5160a66b13026e5e",
+                            "message": "Added new feature",
+                            "date": "2025-06-10 07:12:36"
+                        },
+                        {
+                            "commit_id": "5a3806e58f42eef8",
+                            "message": "Initial commit",
+                            "date": "2025-02-27 07:12:36"
+                        },
+                        {
+                            "commit_id": "3b6a0db7ff8f426f",
+                            "message": "Refactored code",
+                            "date": "2024-11-18 07:12:36"
+                        },
+                        {
+                            "commit_id": "6cce165520c3710d",
+                            "message": "Added new feature",
+                            "date": "2025-06-26 07:12:36"
+                        },
+                        {
+                            "commit_id": "eb29d82f1b21c57e",
+                            "message": "Refactored code",
+                            "date": "2025-04-21 07:12:36"
+                        }
+                    ]
+                },
+                {
+                    "repository_name": "dawnkelley_mobile-app_3",
+                    "description": "Sample project 3 for Dawn Kelley",
+                    "commits": [
+                        {
+                            "commit_id": "2fb1bccabad85334",
+                            "message": "Initial commit",
+                            "date": "2025-03-14 07:12:36"
+                        },
+                        {
+                            "commit_id": "4d2fb099c62d0340",
+                            "message": "Initial commit",
+                            "date": "2025-07-07 07:12:36"
+                        },
+                        {
+                            "commit_id": "d8bc87b26ea16301",
+                            "message": "Initial commit",
+                            "date": "2025-03-12 07:12:36"
+                        },
+                        {
+                            "commit_id": "bc32d8bc6944e5f6",
+                            "message": "Fixed bug",
+                            "date": "2025-03-30 07:12:36"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Michael Jordan",
+            "repositories": [
+                {
+                    "repository_name": "michaeljordan_mobile-app_1",
+                    "description": "Sample project 1 for Michael Jordan",
+                    "commits": [
+                        {
+                            "commit_id": "d236f0d5b679bf48",
+                            "message": "Fixed bug",
+                            "date": "2025-02-11 07:12:36"
+                        },
+                        {
+                            "commit_id": "976778ad83103705",
+                            "message": "Refactored code",
+                            "date": "2024-10-19 07:12:36"
+                        },
+                        {
+                            "commit_id": "63d149afd3a1e45f",
+                            "message": "Added new feature",
+                            "date": "2024-11-12 07:12:36"
+                        },
+                        {
+                            "commit_id": "e302d337a0bd2e64",
+                            "message": "Added new feature",
+                            "date": "2025-03-24 07:12:36"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Alicia Mercer",
+            "repositories": [
+                {
+                    "repository_name": "aliciamercer_mobile-app_1",
+                    "description": "Sample project 1 for Alicia Mercer",
+                    "commits": [
+                        {
+                            "commit_id": "ff544099ef28cb6e",
+                            "message": "Initial commit",
+                            "date": "2025-04-05 07:12:36"
+                        },
+                        {
+                            "commit_id": "dfdba5676a6fbe08",
+                            "message": "Fixed bug",
+                            "date": "2025-06-01 07:12:36"
+                        },
+                        {
+                            "commit_id": "7caa9258a33ee1b2",
+                            "message": "Refactored code",
+                            "date": "2025-05-22 07:12:36"
+                        },
+                        {
+                            "commit_id": "7d75dbea3336586d",
+                            "message": "Refactored code",
+                            "date": "2025-01-02 07:12:36"
+                        },
+                        {
+                            "commit_id": "ab3f7aed57669ba",
+                            "message": "Fixed bug",
+                            "date": "2025-06-05 07:12:36"
+                        },
+                        {
+                            "commit_id": "356a76b75362c6c5",
+                            "message": "Fixed bug",
+                            "date": "2025-06-18 07:12:36"
+                        }
+                    ]
+                },
+                {
+                    "repository_name": "aliciamercer_webapp_2",
+                    "description": "Sample project 2 for Alicia Mercer",
+                    "commits": [
+                        {
+                            "commit_id": "ba97f3fc3e5c97b5",
+                            "message": "Initial commit",
+                            "date": "2025-03-12 07:12:36"
+                        },
+                        {
+                            "commit_id": "590c3ce90cbb0e6f",
+                            "message": "Updated documentation",
+                            "date": "2025-06-13 07:12:36"
+                        },
+                        {
+                            "commit_id": "46f80610c901b714",
+                            "message": "Added new feature",
+                            "date": "2024-10-20 07:12:36"
+                        },
+                        {
+                            "commit_id": "403ae74fe014bf5f",
+                            "message": "Refactored code",
+                            "date": "2025-01-27 07:12:36"
+                        },
+                        {
+                            "commit_id": "8757bb65dbb26f30",
+                            "message": "Fixed bug",
+                            "date": "2024-11-03 07:12:36"
+                        },
+                        {
+                            "commit_id": "ceaf29a606e4d46c",
+                            "message": "Initial commit",
+                            "date": "2025-02-11 07:12:36"
+                        },
+                        {
+                            "commit_id": "908aa0babdf2bddd",
+                            "message": "Fixed bug",
+                            "date": "2024-10-17 07:12:36"
+                        }
+                    ]
+                },
+                {
+                    "repository_name": "aliciamercer_data-visualization_3",
+                    "description": "Sample project 3 for Alicia Mercer",
+                    "commits": [
+                        {
+                            "commit_id": "d226a0156c5d7980",
+                            "message": "Improved performance",
+                            "date": "2025-07-14 07:12:36"
+                        },
+                        {
+                            "commit_id": "bcbc30fdded06af2",
+                            "message": "Fixed bug",
+                            "date": "2024-12-14 07:12:36"
+                        },
+                        {
+                            "commit_id": "edd701fc5063809c",
+                            "message": "Improved performance",
+                            "date": "2024-12-30 07:12:36"
+                        },
+                        {
+                            "commit_id": "2fcb1b875e00b57a",
+                            "message": "Improved performance",
+                            "date": "2024-11-19 07:12:36"
+                        },
+                        {
+                            "commit_id": "4e300118658795c0",
+                            "message": "Updated documentation",
+                            "date": "2025-01-14 07:12:36"
+                        },
+                        {
+                            "commit_id": "83ea06474cd8a30d",
+                            "message": "Updated documentation",
+                            "date": "2025-08-18 07:12:36"
+                        },
+                        {
+                            "commit_id": "a3d3730c476a03b7",
+                            "message": "Initial commit",
+                            "date": "2024-12-07 07:12:36"
+                        },
+                        {
+                            "commit_id": "34302bbb5efe7df0",
+                            "message": "Fixed bug",
+                            "date": "2024-11-05 07:12:36"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Kevin Garcia",
+            "repositories": [
+                {
+                    "repository_name": "kevingarcia_api-service_1",
+                    "description": "Sample project 1 for Kevin Garcia",
+                    "commits": [
+                        {
+                            "commit_id": "88dff6d924654085",
+                            "message": "Added new feature",
+                            "date": "2024-10-10 07:12:36"
+                        },
+                        {
+                            "commit_id": "71ed60250dc31504",
+                            "message": "Updated documentation",
+                            "date": "2025-03-11 07:12:36"
+                        },
+                        {
+                            "commit_id": "1b5b855cd5ff8d03",
+                            "message": "Improved performance",
+                            "date": "2024-11-03 07:12:36"
+                        },
+                        {
+                            "commit_id": "77e1a9f74d2ccb9c",
+                            "message": "Initial commit",
+                            "date": "2025-02-24 07:12:36"
+                        },
+                        {
+                            "commit_id": "53c9dc4d26450b28",
+                            "message": "Fixed bug",
+                            "date": "2025-01-14 07:12:36"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "David Flores",
+            "repositories": [
+                {
+                    "repository_name": "davidflores_api-service_1",
+                    "description": "Sample project 1 for David Flores",
+                    "commits": [
+                        {
+                            "commit_id": "f15368ea77fcc53b",
+                            "message": "Refactored code",
+                            "date": "2024-12-24 07:12:36"
+                        },
+                        {
+                            "commit_id": "c2a1c18967c29219",
+                            "message": "Added new feature",
+                            "date": "2024-10-15 07:12:36"
+                        },
+                        {
+                            "commit_id": "683ef0a1da1ad309",
+                            "message": "Added new feature",
+                            "date": "2025-07-28 07:12:36"
+                        },
+                        {
+                            "commit_id": "14279ba2a462019b",
+                            "message": "Initial commit",
+                            "date": "2025-08-18 07:12:36"
+                        },
+                        {
+                            "commit_id": "f9d52309c3648805",
+                            "message": "Added new feature",
+                            "date": "2024-11-06 07:12:36"
+                        },
+                        {
+                            "commit_id": "a3adf34e7175a41e",
+                            "message": "Updated documentation",
+                            "date": "2024-11-25 07:12:36"
+                        },
+                        {
+                            "commit_id": "aa428c10d3d9bf9f",
+                            "message": "Refactored code",
+                            "date": "2025-03-28 07:12:36"
+                        },
+                        {
+                            "commit_id": "69d6ce36993f14a4",
+                            "message": "Refactored code",
+                            "date": "2024-12-19 07:12:36"
+                        },
+                        {
+                            "commit_id": "1598d8a800f44d2e",
+                            "message": "Added new feature",
+                            "date": "2025-07-07 07:12:36"
+                        }
+                    ]
+                },
+                {
+                    "repository_name": "davidflores_webapp_2",
+                    "description": "Sample project 2 for David Flores",
+                    "commits": [
+                        {
+                            "commit_id": "598776e8b5d9611a",
+                            "message": "Fixed bug",
+                            "date": "2025-03-15 07:12:36"
+                        },
+                        {
+                            "commit_id": "44444142bc6ab7cc",
+                            "message": "Improved performance",
+                            "date": "2025-02-02 07:12:36"
+                        },
+                        {
+                            "commit_id": "bbf8e2edcd5ae52c",
+                            "message": "Initial commit",
+                            "date": "2025-04-12 07:12:36"
+                        },
+                        {
+                            "commit_id": "2c23232cb3fa313a",
+                            "message": "Fixed bug",
+                            "date": "2025-01-22 07:12:36"
+                        },
+                        {
+                            "commit_id": "28ba2b6f200562ef",
+                            "message": "Refactored code",
+                            "date": "2025-06-21 07:12:36"
+                        },
+                        {
+                            "commit_id": "485c532fd4e466c7",
+                            "message": "Added new feature",
+                            "date": "2024-11-17 07:12:36"
+                        },
+                        {
+                            "commit_id": "4136c1ee54470dc2",
+                            "message": "Fixed bug",
+                            "date": "2024-11-14 07:12:36"
+                        },
+                        {
+                            "commit_id": "731ca13212b9c09c",
+                            "message": "Updated documentation",
+                            "date": "2025-07-02 07:12:36"
+                        },
+                        {
+                            "commit_id": "a5a5e86f964a6b2f",
+                            "message": "Fixed bug",
+                            "date": "2025-06-18 07:12:36"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "David Nicholson",
+            "repositories": [
+                {
+                    "repository_name": "davidnicholson_data-visualization_1",
+                    "description": "Sample project 1 for David Nicholson",
+                    "commits": [
+                        {
+                            "commit_id": "8ab717089f68e911",
+                            "message": "Fixed bug",
+                            "date": "2025-08-31 07:12:36"
+                        },
+                        {
+                            "commit_id": "b7e5f76f59d8e264",
+                            "message": "Updated documentation",
+                            "date": "2025-03-21 07:12:36"
+                        },
+                        {
+                            "commit_id": "b73d55a5abb8f355",
+                            "message": "Added new feature",
+                            "date": "2024-09-21 07:12:36"
+                        }
+                    ]
+                },
+                {
+                    "repository_name": "davidnicholson_data-visualization_2",
+                    "description": "Sample project 2 for David Nicholson",
+                    "commits": [
+                        {
+                            "commit_id": "829e398170976354",
+                            "message": "Fixed bug",
+                            "date": "2024-12-08 07:12:36"
+                        },
+                        {
+                            "commit_id": "8029d6420142c6b5",
+                            "message": "Refactored code",
+                            "date": "2025-01-09 07:12:36"
+                        },
+                        {
+                            "commit_id": "14c4a92751e33b20",
+                            "message": "Fixed bug",
+                            "date": "2024-11-27 07:12:36"
+                        },
+                        {
+                            "commit_id": "cfc3140c66d0e924",
+                            "message": "Improved performance",
+                            "date": "2025-07-31 07:12:36"
+                        },
+                        {
+                            "commit_id": "42740cff832eaac0",
+                            "message": "Updated documentation",
+                            "date": "2025-03-22 07:12:36"
+                        }
+                    ]
+                },
+                {
+                    "repository_name": "davidnicholson_data-visualization_3",
+                    "description": "Sample project 3 for David Nicholson",
+                    "commits": [
+                        {
+                            "commit_id": "995f593bda11545f",
+                            "message": "Initial commit",
+                            "date": "2025-04-23 07:12:36"
+                        },
+                        {
+                            "commit_id": "27c18f7f070faa57",
+                            "message": "Initial commit",
+                            "date": "2024-12-10 07:12:36"
+                        },
+                        {
+                            "commit_id": "5206c9be0319a9e7",
+                            "message": "Improved performance",
+                            "date": "2025-08-28 07:12:36"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Brian Gallagher",
+            "repositories": [
+                {
+                    "repository_name": "briangallagher_data-visualization_1",
+                    "description": "Sample project 1 for Brian Gallagher",
+                    "commits": [
+                        {
+                            "commit_id": "ce0211df5587b6f8",
+                            "message": "Fixed bug",
+                            "date": "2025-03-23 07:12:36"
+                        },
+                        {
+                            "commit_id": "9548647f1269c6c",
+                            "message": "Added new feature",
+                            "date": "2024-10-31 07:12:36"
+                        },
+                        {
+                            "commit_id": "f6ab453af601be30",
+                            "message": "Initial commit",
+                            "date": "2025-08-08 07:12:36"
+                        },
+                        {
+                            "commit_id": "a01b042632ece079",
+                            "message": "Fixed bug",
+                            "date": "2024-10-21 07:12:36"
+                        },
+                        {
+                            "commit_id": "40f34072901db420",
+                            "message": "Fixed bug",
+                            "date": "2025-06-26 07:12:36"
+                        },
+                        {
+                            "commit_id": "e0e7d90f7f128e98",
+                            "message": "Fixed bug",
+                            "date": "2025-08-13 07:12:36"
+                        },
+                        {
+                            "commit_id": "e5d9b124216c4045",
+                            "message": "Improved performance",
+                            "date": "2025-03-10 07:12:36"
+                        },
+                        {
+                            "commit_id": "f744f4f24cb24332",
+                            "message": "Improved performance",
+                            "date": "2024-12-02 07:12:36"
+                        },
+                        {
+                            "commit_id": "9a371eb0d49712f6",
+                            "message": "Improved performance",
+                            "date": "2025-08-09 07:12:36"
+                        },
+                        {
+                            "commit_id": "bf8cf069a1eb7b8",
+                            "message": "Improved performance",
+                            "date": "2025-08-22 07:12:36"
+                        }
+                    ]
+                },
+                {
+                    "repository_name": "briangallagher_api-service_2",
+                    "description": "Sample project 2 for Brian Gallagher",
+                    "commits": [
+                        {
+                            "commit_id": "6a1ca408da8015c2",
+                            "message": "Updated documentation",
+                            "date": "2025-02-07 07:12:36"
+                        },
+                        {
+                            "commit_id": "48c72466d5dd2b1a",
+                            "message": "Fixed bug",
+                            "date": "2025-05-24 07:12:36"
+                        },
+                        {
+                            "commit_id": "fad46b9d67376bc2",
+                            "message": "Added new feature",
+                            "date": "2024-12-26 07:12:36"
+                        },
+                        {
+                            "commit_id": "1fc7ecf470346508",
+                            "message": "Added new feature",
+                            "date": "2025-04-04 07:12:36"
+                        },
+                        {
+                            "commit_id": "e87999fc9f9e4a4b",
+                            "message": "Added new feature",
+                            "date": "2025-05-31 07:12:36"
+                        },
+                        {
+                            "commit_id": "a53ff6731f37f876",
+                            "message": "Updated documentation",
+                            "date": "2025-07-01 07:12:36"
+                        }
+                    ]
+                },
+                {
+                    "repository_name": "briangallagher_data-visualization_3",
+                    "description": "Sample project 3 for Brian Gallagher",
+                    "commits": [
+                        {
+                            "commit_id": "4a20a159b642cf3e",
+                            "message": "Initial commit",
+                            "date": "2025-05-12 07:12:36"
+                        },
+                        {
+                            "commit_id": "4d9fecb52ce45312",
+                            "message": "Initial commit",
+                            "date": "2025-07-23 07:12:36"
+                        },
+                        {
+                            "commit_id": "b2be7143cbf6c970",
+                            "message": "Initial commit",
+                            "date": "2025-02-11 07:12:36"
+                        },
+                        {
+                            "commit_id": "647d17ad1c4c143f",
+                            "message": "Updated documentation",
+                            "date": "2025-04-29 07:12:36"
+                        },
+                        {
+                            "commit_id": "b365704586077828",
+                            "message": "Initial commit",
+                            "date": "2025-08-20 07:12:36"
+                        },
+                        {
+                            "commit_id": "db8070ae7c348a54",
+                            "message": "Improved performance",
+                            "date": "2024-12-19 07:12:36"
+                        },
+                        {
+                            "commit_id": "626e8577d4dab33a",
+                            "message": "Refactored code",
+                            "date": "2025-03-12 07:12:36"
+                        },
+                        {
+                            "commit_id": "64f92967216a55c5",
+                            "message": "Refactored code",
+                            "date": "2025-08-10 07:12:36"
+                        },
+                        {
+                            "commit_id": "d435644ad042c497",
+                            "message": "Added new feature",
+                            "date": "2025-06-20 07:12:36"
+                        },
+                        {
+                            "commit_id": "b452bd1f28042012",
+                            "message": "Initial commit",
+                            "date": "2025-03-19 07:12:36"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Brianna Short",
+            "repositories": [
+                {
+                    "repository_name": "briannashort_api-service_1",
+                    "description": "Sample project 1 for Brianna Short",
+                    "commits": [
+                        {
+                            "commit_id": "53206d42016c880c",
+                            "message": "Updated documentation",
+                            "date": "2024-11-09 07:12:36"
+                        },
+                        {
+                            "commit_id": "fcf7073ec59ac882",
+                            "message": "Fixed bug",
+                            "date": "2025-03-30 07:12:36"
+                        },
+                        {
+                            "commit_id": "ba38b3eaba0258f1",
+                            "message": "Added new feature",
+                            "date": "2024-10-20 07:12:36"
+                        },
+                        {
+                            "commit_id": "c55b80c067d65e65",
+                            "message": "Improved performance",
+                            "date": "2024-09-25 07:12:36"
+                        },
+                        {
+                            "commit_id": "4c33787e4e8138a8",
+                            "message": "Added new feature",
+                            "date": "2025-08-13 07:12:36"
+                        },
+                        {
+                            "commit_id": "1de428acbac8924f",
+                            "message": "Improved performance",
+                            "date": "2025-07-11 07:12:36"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Kimberly Oconnell",
+            "repositories": [
+                {
+                    "repository_name": "kimberlyoconnell_api-service_1",
+                    "description": "Sample project 1 for Kimberly Oconnell",
+                    "commits": [
+                        {
+                            "commit_id": "9e46fa354beae4dc",
+                            "message": "Added new feature",
+                            "date": "2025-03-21 07:12:36"
+                        },
+                        {
+                            "commit_id": "8b2f90960463b57f",
+                            "message": "Improved performance",
+                            "date": "2024-11-28 07:12:36"
+                        },
+                        {
+                            "commit_id": "5a04b47eb63f5cfb",
+                            "message": "Refactored code",
+                            "date": "2025-05-16 07:12:36"
+                        },
+                        {
+                            "commit_id": "15a4b3bc99ab8fbb",
+                            "message": "Initial commit",
+                            "date": "2025-05-26 07:12:36"
+                        },
+                        {
+                            "commit_id": "e26745ebcdf781df",
+                            "message": "Added new feature",
+                            "date": "2025-05-01 07:12:36"
+                        }
+                    ]
+                },
+                {
+                    "repository_name": "kimberlyoconnell_machine-learning_2",
+                    "description": "Sample project 2 for Kimberly Oconnell",
+                    "commits": [
+                        {
+                            "commit_id": "c3bdb820e4203ddb",
+                            "message": "Initial commit",
+                            "date": "2024-09-20 07:12:36"
+                        },
+                        {
+                            "commit_id": "6a35799cb42f3511",
+                            "message": "Updated documentation",
+                            "date": "2025-09-06 07:12:36"
+                        },
+                        {
+                            "commit_id": "50c65defdd0bab30",
+                            "message": "Fixed bug",
+                            "date": "2025-01-12 07:12:36"
+                        },
+                        {
+                            "commit_id": "65b7ea452cca4d19",
+                            "message": "Added new feature",
+                            "date": "2024-12-24 07:12:36"
+                        },
+                        {
+                            "commit_id": "3d56fa6223bb29b9",
+                            "message": "Updated documentation",
+                            "date": "2025-05-24 07:12:36"
+                        },
+                        {
+                            "commit_id": "3dd62eb05002067",
+                            "message": "Added new feature",
+                            "date": "2025-07-29 07:12:36"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Robin Fuentes",
+            "repositories": [
+                {
+                    "repository_name": "robinfuentes_data-visualization_1",
+                    "description": "Sample project 1 for Robin Fuentes",
+                    "commits": [
+                        {
+                            "commit_id": "f1eaaecebd80a353",
+                            "message": "Improved performance",
+                            "date": "2025-04-15 07:12:36"
+                        },
+                        {
+                            "commit_id": "6231fc7bd20991d4",
+                            "message": "Improved performance",
+                            "date": "2025-06-24 07:12:36"
+                        },
+                        {
+                            "commit_id": "1c75d466bf713943",
+                            "message": "Improved performance",
+                            "date": "2024-12-31 07:12:36"
+                        },
+                        {
+                            "commit_id": "131bd08762f743fb",
+                            "message": "Initial commit",
+                            "date": "2025-07-17 07:12:36"
+                        },
+                        {
+                            "commit_id": "1914ed2998d394db",
+                            "message": "Initial commit",
+                            "date": "2025-04-30 07:12:36"
+                        }
+                    ]
+                },
+                {
+                    "repository_name": "robinfuentes_machine-learning_2",
+                    "description": "Sample project 2 for Robin Fuentes",
+                    "commits": [
+                        {
+                            "commit_id": "cfe9a4052fc36406",
+                            "message": "Refactored code",
+                            "date": "2024-12-29 07:12:36"
+                        },
+                        {
+                            "commit_id": "5455777d67ee6289",
+                            "message": "Fixed bug",
+                            "date": "2025-02-24 07:12:36"
+                        },
+                        {
+                            "commit_id": "f21393dcbf1d4cca",
+                            "message": "Improved performance",
+                            "date": "2025-03-05 07:12:36"
+                        }
+                    ]
+                },
+                {
+                    "repository_name": "robinfuentes_data-visualization_3",
+                    "description": "Sample project 3 for Robin Fuentes",
+                    "commits": [
+                        {
+                            "commit_id": "1b498c09442585af",
+                            "message": "Fixed bug",
+                            "date": "2025-08-10 07:12:36"
+                        },
+                        {
+                            "commit_id": "3bea5d223181abc4",
+                            "message": "Initial commit",
+                            "date": "2025-08-08 07:12:36"
+                        },
+                        {
+                            "commit_id": "2095d761437f3e5f",
+                            "message": "Added new feature",
+                            "date": "2025-04-29 07:12:36"
+                        },
+                        {
+                            "commit_id": "351795652bfd2be",
+                            "message": "Fixed bug",
+                            "date": "2025-01-07 07:12:36"
+                        },
+                        {
+                            "commit_id": "dac35d12143ebfaa",
+                            "message": "Improved performance",
+                            "date": "2024-11-18 07:12:36"
+                        },
+                        {
+                            "commit_id": "1f6b3e27abfd3503",
+                            "message": "Improved performance",
+                            "date": "2024-12-28 07:12:36"
+                        },
+                        {
+                            "commit_id": "31a49fd03dc5e3a8",
+                            "message": "Fixed bug",
+                            "date": "2024-09-26 07:12:36"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Sherry Jackson",
+            "repositories": [
+                {
+                    "repository_name": "sherryjackson_machine-learning_1",
+                    "description": "Sample project 1 for Sherry Jackson",
+                    "commits": [
+                        {
+                            "commit_id": "b96c3fdf6a0729cb",
+                            "message": "Updated documentation",
+                            "date": "2025-08-29 07:12:36"
+                        },
+                        {
+                            "commit_id": "58d9d208f38b2a11",
+                            "message": "Added new feature",
+                            "date": "2025-07-17 07:12:36"
+                        },
+                        {
+                            "commit_id": "25bb2a871d5d4235",
+                            "message": "Fixed bug",
+                            "date": "2025-06-07 07:12:36"
+                        },
+                        {
+                            "commit_id": "54be10fd4af06e20",
+                            "message": "Added new feature",
+                            "date": "2025-03-18 07:12:36"
+                        },
+                        {
+                            "commit_id": "53ad33232e22aad",
+                            "message": "Added new feature",
+                            "date": "2025-07-27 07:12:36"
+                        },
+                        {
+                            "commit_id": "a212598190950be8",
+                            "message": "Initial commit",
+                            "date": "2025-04-06 07:12:36"
+                        },
+                        {
+                            "commit_id": "355beffd2dc56a21",
+                            "message": "Updated documentation",
+                            "date": "2025-01-24 07:12:36"
+                        }
+                    ]
+                },
+                {
+                    "repository_name": "sherryjackson_mobile-app_2",
+                    "description": "Sample project 2 for Sherry Jackson",
+                    "commits": [
+                        {
+                            "commit_id": "d589ec7eae9f214e",
+                            "message": "Improved performance",
+                            "date": "2025-02-15 07:12:36"
+                        },
+                        {
+                            "commit_id": "baa5bcee168d918b",
+                            "message": "Improved performance",
+                            "date": "2025-03-14 07:12:36"
+                        },
+                        {
+                            "commit_id": "e330478d0fe78a2d",
+                            "message": "Updated documentation",
+                            "date": "2025-01-22 07:12:36"
+                        },
+                        {
+                            "commit_id": "f1756255d165c228",
+                            "message": "Refactored code",
+                            "date": "2025-05-20 07:12:36"
+                        },
+                        {
+                            "commit_id": "f7c388c7c2169cad",
+                            "message": "Initial commit",
+                            "date": "2024-11-20 07:12:36"
+                        },
+                        {
+                            "commit_id": "fc922530312b0b2f",
+                            "message": "Improved performance",
+                            "date": "2025-06-05 07:12:36"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Brian Olson",
+            "repositories": [
+                {
+                    "repository_name": "brianolson_data-visualization_1",
+                    "description": "Sample project 1 for Brian Olson",
+                    "commits": [
+                        {
+                            "commit_id": "83d52975e07fc0f9",
+                            "message": "Refactored code",
+                            "date": "2024-09-26 07:12:36"
+                        },
+                        {
+                            "commit_id": "5dacb3e5c9e80b59",
+                            "message": "Improved performance",
+                            "date": "2025-07-07 07:12:36"
+                        },
+                        {
+                            "commit_id": "f0cbcc0fb0b647e0",
+                            "message": "Updated documentation",
+                            "date": "2025-04-03 07:12:36"
+                        }
+                    ]
+                },
+                {
+                    "repository_name": "brianolson_api-service_2",
+                    "description": "Sample project 2 for Brian Olson",
+                    "commits": [
+                        {
+                            "commit_id": "229765e1e16345da",
+                            "message": "Updated documentation",
+                            "date": "2024-10-25 07:12:36"
+                        },
+                        {
+                            "commit_id": "db4a9649adfd9988",
+                            "message": "Initial commit",
+                            "date": "2025-03-11 07:12:36"
+                        },
+                        {
+                            "commit_id": "a65d33dfe27221ae",
+                            "message": "Initial commit",
+                            "date": "2025-05-25 07:12:36"
+                        },
+                        {
+                            "commit_id": "d5daea0b9234a30",
+                            "message": "Updated documentation",
+                            "date": "2025-05-29 07:12:36"
+                        },
+                        {
+                            "commit_id": "410f0e8ce9854fc5",
+                            "message": "Refactored code",
+                            "date": "2024-10-30 07:12:36"
+                        },
+                        {
+                            "commit_id": "8b1bbb11517ed48f",
+                            "message": "Added new feature",
+                            "date": "2025-02-13 07:12:36"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Michael Cardenas",
+            "repositories": [
+                {
+                    "repository_name": "michaelcardenas_mobile-app_1",
+                    "description": "Sample project 1 for Michael Cardenas",
+                    "commits": [
+                        {
+                            "commit_id": "8e3ae0ad46ed0d13",
+                            "message": "Initial commit",
+                            "date": "2025-04-12 07:12:36"
+                        },
+                        {
+                            "commit_id": "68aa629ca90f534c",
+                            "message": "Refactored code",
+                            "date": "2025-07-26 07:12:36"
+                        },
+                        {
+                            "commit_id": "ae52c5e2acf4a646",
+                            "message": "Fixed bug",
+                            "date": "2025-03-11 07:12:36"
+                        },
+                        {
+                            "commit_id": "e2ded4e816e241ed",
+                            "message": "Improved performance",
+                            "date": "2024-11-02 07:12:36"
+                        },
+                        {
+                            "commit_id": "5e34fad70b36cdaa",
+                            "message": "Initial commit",
+                            "date": "2025-07-22 07:12:36"
+                        },
+                        {
+                            "commit_id": "1b4d2e31b93befe9",
+                            "message": "Refactored code",
+                            "date": "2025-07-04 07:12:36"
+                        },
+                        {
+                            "commit_id": "225c8a412e44f987",
+                            "message": "Initial commit",
+                            "date": "2025-04-05 07:12:36"
+                        },
+                        {
+                            "commit_id": "e3c30520330ebfe4",
+                            "message": "Improved performance",
+                            "date": "2024-10-09 07:12:36"
+                        },
+                        {
+                            "commit_id": "2900871bb47e6e2a",
+                            "message": "Fixed bug",
+                            "date": "2024-12-30 07:12:36"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Kylie Morgan",
+            "repositories": [
+                {
+                    "repository_name": "kyliemorgan_mobile-app_1",
+                    "description": "Sample project 1 for Kylie Morgan",
+                    "commits": [
+                        {
+                            "commit_id": "3b65408dec0a6a88",
+                            "message": "Added new feature",
+                            "date": "2025-07-31 07:12:36"
+                        },
+                        {
+                            "commit_id": "76da60b93b45e2a3",
+                            "message": "Initial commit",
+                            "date": "2025-01-20 07:12:36"
+                        },
+                        {
+                            "commit_id": "bfeda44db565bb0b",
+                            "message": "Refactored code",
+                            "date": "2025-07-08 07:12:36"
+                        }
+                    ]
+                },
+                {
+                    "repository_name": "kyliemorgan_webapp_2",
+                    "description": "Sample project 2 for Kylie Morgan",
+                    "commits": [
+                        {
+                            "commit_id": "5991a84f341e1e7e",
+                            "message": "Refactored code",
+                            "date": "2025-03-21 07:12:36"
+                        },
+                        {
+                            "commit_id": "cef40db0000d2d68",
+                            "message": "Refactored code",
+                            "date": "2025-06-04 07:12:36"
+                        },
+                        {
+                            "commit_id": "8906e736cfad6b72",
+                            "message": "Fixed bug",
+                            "date": "2025-06-26 07:12:36"
+                        },
+                        {
+                            "commit_id": "f82671f66a258774",
+                            "message": "Updated documentation",
+                            "date": "2024-12-12 07:12:36"
+                        }
+                    ]
+                },
+                {
+                    "repository_name": "kyliemorgan_mobile-app_3",
+                    "description": "Sample project 3 for Kylie Morgan",
+                    "commits": [
+                        {
+                            "commit_id": "d9e32c58969d57ad",
+                            "message": "Improved performance",
+                            "date": "2025-01-20 07:12:36"
+                        },
+                        {
+                            "commit_id": "de667a43ace7fcee",
+                            "message": "Updated documentation",
+                            "date": "2025-06-28 07:12:36"
+                        },
+                        {
+                            "commit_id": "38b1b7b412d252e3",
+                            "message": "Updated documentation",
+                            "date": "2025-02-04 07:12:36"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Sean Johnson",
+            "repositories": [
+                {
+                    "repository_name": "seanjohnson_machine-learning_1",
+                    "description": "Sample project 1 for Sean Johnson",
+                    "commits": [
+                        {
+                            "commit_id": "fda1d73718542644",
+                            "message": "Refactored code",
+                            "date": "2025-03-12 07:12:36"
+                        },
+                        {
+                            "commit_id": "2b063e5f391e3afb",
+                            "message": "Updated documentation",
+                            "date": "2025-05-04 07:12:36"
+                        },
+                        {
+                            "commit_id": "c31e76f0bcb39c72",
+                            "message": "Improved performance",
+                            "date": "2025-03-06 07:12:36"
+                        },
+                        {
+                            "commit_id": "c5f1c7486759d288",
+                            "message": "Improved performance",
+                            "date": "2025-03-12 07:12:36"
+                        },
+                        {
+                            "commit_id": "1bfca97a45d52b2a",
+                            "message": "Improved performance",
+                            "date": "2025-05-30 07:12:36"
+                        }
+                    ]
+                },
+                {
+                    "repository_name": "seanjohnson_data-visualization_2",
+                    "description": "Sample project 2 for Sean Johnson",
+                    "commits": [
+                        {
+                            "commit_id": "eae5e4b012c259b6",
+                            "message": "Fixed bug",
+                            "date": "2025-02-08 07:12:36"
+                        },
+                        {
+                            "commit_id": "7615567cc7625e5a",
+                            "message": "Initial commit",
+                            "date": "2025-02-05 07:12:36"
+                        },
+                        {
+                            "commit_id": "695eb29771c594b1",
+                            "message": "Added new feature",
+                            "date": "2025-04-20 07:12:36"
+                        },
+                        {
+                            "commit_id": "f08b7a40e8f1f591",
+                            "message": "Updated documentation",
+                            "date": "2024-10-05 07:12:36"
+                        },
+                        {
+                            "commit_id": "6c5859609615a742",
+                            "message": "Fixed bug",
+                            "date": "2025-05-26 07:12:36"
+                        },
+                        {
+                            "commit_id": "b95bcfe9c41f4f73",
+                            "message": "Added new feature",
+                            "date": "2025-03-05 07:12:36"
+                        },
+                        {
+                            "commit_id": "96299f1d22cbcfb6",
+                            "message": "Improved performance",
+                            "date": "2025-06-18 07:12:36"
+                        },
+                        {
+                            "commit_id": "647c0cb2fcf0fc9",
+                            "message": "Updated documentation",
+                            "date": "2024-11-08 07:12:36"
+                        },
+                        {
+                            "commit_id": "89c60b3bab0adf0e",
+                            "message": "Improved performance",
+                            "date": "2024-11-11 07:12:36"
+                        },
+                        {
+                            "commit_id": "9196f792430753ce",
+                            "message": "Fixed bug",
+                            "date": "2025-01-16 07:12:36"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Brittany Wood",
+            "repositories": [
+                {
+                    "repository_name": "brittanywood_webapp_1",
+                    "description": "Sample project 1 for Brittany Wood",
+                    "commits": [
+                        {
+                            "commit_id": "db7e67280cf56fc8",
+                            "message": "Initial commit",
+                            "date": "2025-03-27 07:12:36"
+                        },
+                        {
+                            "commit_id": "6f02efe6845930",
+                            "message": "Fixed bug",
+                            "date": "2025-05-11 07:12:36"
+                        },
+                        {
+                            "commit_id": "c406c2e34f148fc4",
+                            "message": "Initial commit",
+                            "date": "2024-10-18 07:12:36"
+                        },
+                        {
+                            "commit_id": "b04fd7d98d80d464",
+                            "message": "Updated documentation",
+                            "date": "2025-04-28 07:12:36"
+                        }
+                    ]
+                },
+                {
+                    "repository_name": "brittanywood_api-service_2",
+                    "description": "Sample project 2 for Brittany Wood",
+                    "commits": [
+                        {
+                            "commit_id": "dfa9f4709b5c6282",
+                            "message": "Improved performance",
+                            "date": "2025-05-10 07:12:36"
+                        },
+                        {
+                            "commit_id": "d6a18179e333d640",
+                            "message": "Initial commit",
+                            "date": "2025-06-05 07:12:36"
+                        },
+                        {
+                            "commit_id": "c3752acb06335b95",
+                            "message": "Added new feature",
+                            "date": "2025-09-14 07:12:36"
+                        },
+                        {
+                            "commit_id": "595b48957d1d86de",
+                            "message": "Refactored code",
+                            "date": "2024-10-11 07:12:36"
+                        },
+                        {
+                            "commit_id": "5e9e6481d9f3c195",
+                            "message": "Initial commit",
+                            "date": "2025-08-21 07:12:36"
+                        },
+                        {
+                            "commit_id": "24d06bcbd3deeef7",
+                            "message": "Refactored code",
+                            "date": "2024-12-30 07:12:36"
+                        },
+                        {
+                            "commit_id": "8ea0ba73021c98a7",
+                            "message": "Refactored code",
+                            "date": "2025-07-20 07:12:36"
+                        },
+                        {
+                            "commit_id": "64a5480118b9d1ca",
+                            "message": "Added new feature",
+                            "date": "2024-11-18 07:12:36"
+                        },
+                        {
+                            "commit_id": "838b4074a19f2658",
+                            "message": "Added new feature",
+                            "date": "2025-08-27 07:12:36"
+                        }
+                    ]
+                },
+                {
+                    "repository_name": "brittanywood_mobile-app_3",
+                    "description": "Sample project 3 for Brittany Wood",
+                    "commits": [
+                        {
+                            "commit_id": "96d953be0a5846bd",
+                            "message": "Refactored code",
+                            "date": "2025-02-09 07:12:36"
+                        },
+                        {
+                            "commit_id": "b653fa47059f4fd1",
+                            "message": "Added new feature",
+                            "date": "2025-05-20 07:12:36"
+                        },
+                        {
+                            "commit_id": "931246a8dfff0fa8",
+                            "message": "Added new feature",
+                            "date": "2025-03-27 07:12:36"
+                        },
+                        {
+                            "commit_id": "aab2ce3cadb6ad28",
+                            "message": "Improved performance",
+                            "date": "2025-07-21 07:12:36"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Douglas Collins",
+            "repositories": [
+                {
+                    "repository_name": "douglascollins_data-visualization_1",
+                    "description": "Sample project 1 for Douglas Collins",
+                    "commits": [
+                        {
+                            "commit_id": "4d990ac476627094",
+                            "message": "Updated documentation",
+                            "date": "2025-01-31 07:12:36"
+                        },
+                        {
+                            "commit_id": "319a9e8475af6c3f",
+                            "message": "Initial commit",
+                            "date": "2025-03-11 07:12:36"
+                        },
+                        {
+                            "commit_id": "c76ff98ebea84832",
+                            "message": "Refactored code",
+                            "date": "2025-02-17 07:12:36"
+                        },
+                        {
+                            "commit_id": "a6df32debb0c913b",
+                            "message": "Added new feature",
+                            "date": "2025-05-22 07:12:36"
+                        },
+                        {
+                            "commit_id": "79dd5486b9a272fc",
+                            "message": "Improved performance",
+                            "date": "2025-05-28 07:12:36"
+                        },
+                        {
+                            "commit_id": "992c48a72cb65e2f",
+                            "message": "Fixed bug",
+                            "date": "2025-07-20 07:12:36"
+                        },
+                        {
+                            "commit_id": "a4b3175739285fce",
+                            "message": "Refactored code",
+                            "date": "2024-10-07 07:12:36"
+                        },
+                        {
+                            "commit_id": "ed1287e686b4a533",
+                            "message": "Updated documentation",
+                            "date": "2024-10-20 07:12:36"
+                        },
+                        {
+                            "commit_id": "7207aee347710335",
+                            "message": "Updated documentation",
+                            "date": "2025-05-31 07:12:36"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Raymond Frey",
+            "repositories": [
+                {
+                    "repository_name": "raymondfrey_mobile-app_1",
+                    "description": "Sample project 1 for Raymond Frey",
+                    "commits": [
+                        {
+                            "commit_id": "8a274b44aa9c71a3",
+                            "message": "Initial commit",
+                            "date": "2025-08-12 07:12:36"
+                        },
+                        {
+                            "commit_id": "6a52b3d3b2d992e9",
+                            "message": "Initial commit",
+                            "date": "2025-02-22 07:12:36"
+                        },
+                        {
+                            "commit_id": "1a7292301e8a354f",
+                            "message": "Improved performance",
+                            "date": "2024-12-29 07:12:36"
+                        },
+                        {
+                            "commit_id": "1174fa84975e85d",
+                            "message": "Improved performance",
+                            "date": "2025-05-18 07:12:36"
+                        }
+                    ]
+                },
+                {
+                    "repository_name": "raymondfrey_api-service_2",
+                    "description": "Sample project 2 for Raymond Frey",
+                    "commits": [
+                        {
+                            "commit_id": "82245af903d376c0",
+                            "message": "Fixed bug",
+                            "date": "2024-10-30 07:12:36"
+                        },
+                        {
+                            "commit_id": "60fc72c6a5349e6a",
+                            "message": "Fixed bug",
+                            "date": "2025-03-02 07:12:36"
+                        },
+                        {
+                            "commit_id": "636de35904ce259c",
+                            "message": "Initial commit",
+                            "date": "2024-09-23 07:12:36"
+                        },
+                        {
+                            "commit_id": "f43bbbbec93c7e39",
+                            "message": "Refactored code",
+                            "date": "2024-11-03 07:12:36"
+                        },
+                        {
+                            "commit_id": "2aba658454972f8a",
+                            "message": "Refactored code",
+                            "date": "2025-06-12 07:12:36"
+                        },
+                        {
+                            "commit_id": "5319cf54d8b51785",
+                            "message": "Updated documentation",
+                            "date": "2025-06-26 07:12:36"
+                        }
+                    ]
+                },
+                {
+                    "repository_name": "raymondfrey_data-visualization_3",
+                    "description": "Sample project 3 for Raymond Frey",
+                    "commits": [
+                        {
+                            "commit_id": "92f07b6b6232f791",
+                            "message": "Improved performance",
+                            "date": "2025-07-31 07:12:36"
+                        },
+                        {
+                            "commit_id": "53acd9960f1e1b00",
+                            "message": "Fixed bug",
+                            "date": "2024-11-04 07:12:36"
+                        },
+                        {
+                            "commit_id": "911208bc840daebf",
+                            "message": "Initial commit",
+                            "date": "2025-08-01 07:12:36"
+                        },
+                        {
+                            "commit_id": "5448708b59eb6ffe",
+                            "message": "Initial commit",
+                            "date": "2025-05-28 07:12:36"
+                        },
+                        {
+                            "commit_id": "75848e528dac6d07",
+                            "message": "Fixed bug",
+                            "date": "2025-06-08 07:12:36"
+                        },
+                        {
+                            "commit_id": "e1ac8dc5883126ec",
+                            "message": "Refactored code",
+                            "date": "2025-01-09 07:12:36"
+                        },
+                        {
+                            "commit_id": "367679043d99b1bb",
+                            "message": "Initial commit",
+                            "date": "2024-12-06 07:12:36"
+                        },
+                        {
+                            "commit_id": "9880bba45560b289",
+                            "message": "Refactored code",
+                            "date": "2025-03-28 07:12:36"
+                        },
+                        {
+                            "commit_id": "356e32be9ccaccc9",
+                            "message": "Initial commit",
+                            "date": "2024-10-08 07:12:36"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Isaac Jackson",
+            "repositories": [
+                {
+                    "repository_name": "isaacjackson_api-service_1",
+                    "description": "Sample project 1 for Isaac Jackson",
+                    "commits": [
+                        {
+                            "commit_id": "a9d6480c62397593",
+                            "message": "Updated documentation",
+                            "date": "2025-07-29 07:12:36"
+                        },
+                        {
+                            "commit_id": "5370c5ecb00ba9bf",
+                            "message": "Initial commit",
+                            "date": "2025-07-16 07:12:36"
+                        },
+                        {
+                            "commit_id": "9858820e3f049fc4",
+                            "message": "Added new feature",
+                            "date": "2025-07-18 07:12:36"
+                        },
+                        {
+                            "commit_id": "80a3eed060cde9c3",
+                            "message": "Refactored code",
+                            "date": "2024-11-25 07:12:36"
+                        },
+                        {
+                            "commit_id": "22af3c6466ba4bc0",
+                            "message": "Fixed bug",
+                            "date": "2024-11-19 07:12:36"
+                        },
+                        {
+                            "commit_id": "67dbeb274f74651b",
+                            "message": "Improved performance",
+                            "date": "2025-03-10 07:12:36"
+                        },
+                        {
+                            "commit_id": "70b17ca48fee7a4d",
+                            "message": "Refactored code",
+                            "date": "2025-01-06 07:12:36"
+                        },
+                        {
+                            "commit_id": "2e3f2dec6c64c68",
+                            "message": "Added new feature",
+                            "date": "2024-12-19 07:12:36"
+                        },
+                        {
+                            "commit_id": "2a94251d170fa562",
+                            "message": "Added new feature",
+                            "date": "2024-12-25 07:12:36"
+                        }
+                    ]
+                },
+                {
+                    "repository_name": "isaacjackson_api-service_2",
+                    "description": "Sample project 2 for Isaac Jackson",
+                    "commits": [
+                        {
+                            "commit_id": "b9ef7408d282f3df",
+                            "message": "Initial commit",
+                            "date": "2024-10-09 07:12:36"
+                        },
+                        {
+                            "commit_id": "39dc66810d9580b5",
+                            "message": "Initial commit",
+                            "date": "2025-02-26 07:12:36"
+                        },
+                        {
+                            "commit_id": "813199b657f11de2",
+                            "message": "Refactored code",
+                            "date": "2025-09-05 07:12:36"
+                        },
+                        {
+                            "commit_id": "7785b8824c786e6f",
+                            "message": "Added new feature",
+                            "date": "2024-12-31 07:12:36"
+                        },
+                        {
+                            "commit_id": "8d7c1c768d01798f",
+                            "message": "Improved performance",
+                            "date": "2025-01-12 07:12:36"
+                        }
+                    ]
+                },
+                {
+                    "repository_name": "isaacjackson_data-visualization_3",
+                    "description": "Sample project 3 for Isaac Jackson",
+                    "commits": [
+                        {
+                            "commit_id": "3c00acd299a13988",
+                            "message": "Improved performance",
+                            "date": "2025-01-30 07:12:36"
+                        },
+                        {
+                            "commit_id": "39db7fdf8464c015",
+                            "message": "Initial commit",
+                            "date": "2025-07-05 07:12:36"
+                        },
+                        {
+                            "commit_id": "a9765c4d525b4a4c",
+                            "message": "Updated documentation",
+                            "date": "2025-01-03 07:12:36"
+                        },
+                        {
+                            "commit_id": "da47582e976274c6",
+                            "message": "Improved performance",
+                            "date": "2025-07-17 07:12:36"
+                        },
+                        {
+                            "commit_id": "bde68140bc16b94",
+                            "message": "Refactored code",
+                            "date": "2024-11-22 07:12:36"
+                        },
+                        {
+                            "commit_id": "4ed276f3da06d1ac",
+                            "message": "Refactored code",
+                            "date": "2025-02-02 07:12:36"
+                        },
+                        {
+                            "commit_id": "a5c8c4fabb2817b",
+                            "message": "Refactored code",
+                            "date": "2025-01-25 07:12:36"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "John Dominguez",
+            "repositories": [
+                {
+                    "repository_name": "johndominguez_machine-learning_1",
+                    "description": "Sample project 1 for John Dominguez",
+                    "commits": [
+                        {
+                            "commit_id": "1171564298602b7a",
+                            "message": "Refactored code",
+                            "date": "2025-06-14 07:12:36"
+                        },
+                        {
+                            "commit_id": "e1acefc4bf568797",
+                            "message": "Updated documentation",
+                            "date": "2025-06-15 07:12:36"
+                        },
+                        {
+                            "commit_id": "f6b0f7ac87383f19",
+                            "message": "Added new feature",
+                            "date": "2025-08-06 07:12:36"
+                        },
+                        {
+                            "commit_id": "ac395ad420277e11",
+                            "message": "Fixed bug",
+                            "date": "2025-09-04 07:12:36"
+                        },
+                        {
+                            "commit_id": "c3499b0b0df88766",
+                            "message": "Added new feature",
+                            "date": "2025-05-20 07:12:36"
+                        },
+                        {
+                            "commit_id": "13848cd379a1d38c",
+                            "message": "Initial commit",
+                            "date": "2025-03-14 07:12:36"
+                        },
+                        {
+                            "commit_id": "1e272f305c6bdc7d",
+                            "message": "Improved performance",
+                            "date": "2025-05-02 07:12:36"
+                        },
+                        {
+                            "commit_id": "5fd995cd04e2c80",
+                            "message": "Updated documentation",
+                            "date": "2025-04-06 07:12:36"
+                        },
+                        {
+                            "commit_id": "2b72d6641acbd63d",
+                            "message": "Improved performance",
+                            "date": "2025-01-25 07:12:36"
+                        }
+                    ]
+                },
+                {
+                    "repository_name": "johndominguez_api-service_2",
+                    "description": "Sample project 2 for John Dominguez",
+                    "commits": [
+                        {
+                            "commit_id": "bec9bed40e1b9831",
+                            "message": "Refactored code",
+                            "date": "2025-04-18 07:12:36"
+                        },
+                        {
+                            "commit_id": "1de03c4e2d38a293",
+                            "message": "Refactored code",
+                            "date": "2025-05-17 07:12:36"
+                        },
+                        {
+                            "commit_id": "cb1a38e593b3581d",
+                            "message": "Added new feature",
+                            "date": "2024-11-22 07:12:36"
+                        },
+                        {
+                            "commit_id": "90eb4e6b2f3eaf3d",
+                            "message": "Improved performance",
+                            "date": "2024-11-23 07:12:36"
+                        },
+                        {
+                            "commit_id": "f39132cd9f8709db",
+                            "message": "Updated documentation",
+                            "date": "2024-11-05 07:12:36"
+                        },
+                        {
+                            "commit_id": "975f775daab23bed",
+                            "message": "Improved performance",
+                            "date": "2025-06-20 07:12:36"
+                        },
+                        {
+                            "commit_id": "fcb6451e5ef0889c",
+                            "message": "Fixed bug",
+                            "date": "2025-04-15 07:12:36"
+                        },
+                        {
+                            "commit_id": "1664a4da15b41a18",
+                            "message": "Updated documentation",
+                            "date": "2024-11-01 07:12:36"
+                        },
+                        {
+                            "commit_id": "88868fedb8bb09d4",
+                            "message": "Refactored code",
+                            "date": "2025-02-13 07:12:36"
+                        }
+                    ]
+                },
+                {
+                    "repository_name": "johndominguez_machine-learning_3",
+                    "description": "Sample project 3 for John Dominguez",
+                    "commits": [
+                        {
+                            "commit_id": "46c87754c8b310a9",
+                            "message": "Initial commit",
+                            "date": "2024-10-14 07:12:36"
+                        },
+                        {
+                            "commit_id": "28ffacdd0ff7f8ee",
+                            "message": "Fixed bug",
+                            "date": "2024-09-17 07:12:36"
+                        },
+                        {
+                            "commit_id": "50b7d018917f67b2",
+                            "message": "Updated documentation",
+                            "date": "2025-09-07 07:12:36"
+                        },
+                        {
+                            "commit_id": "9992ab5e16a96037",
+                            "message": "Updated documentation",
+                            "date": "2025-06-28 07:12:36"
+                        },
+                        {
+                            "commit_id": "ca611440f1c47cb2",
+                            "message": "Updated documentation",
+                            "date": "2025-06-29 07:12:36"
+                        },
+                        {
+                            "commit_id": "5827ef1d64fdc9ee",
+                            "message": "Fixed bug",
+                            "date": "2025-01-28 07:12:36"
+                        },
+                        {
+                            "commit_id": "a075824bb24647f4",
+                            "message": "Initial commit",
+                            "date": "2025-09-07 07:12:36"
+                        },
+                        {
+                            "commit_id": "88d82e30fe0de632",
+                            "message": "Improved performance",
+                            "date": "2025-02-12 07:12:36"
+                        },
+                        {
+                            "commit_id": "1c69706c919aef0c",
+                            "message": "Refactored code",
+                            "date": "2025-01-23 07:12:36"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Clinton Benton",
+            "repositories": [
+                {
+                    "repository_name": "clintonbenton_api-service_1",
+                    "description": "Sample project 1 for Clinton Benton",
+                    "commits": [
+                        {
+                            "commit_id": "1c9176a2bd19ad64",
+                            "message": "Added new feature",
+                            "date": "2025-05-25 07:12:36"
+                        },
+                        {
+                            "commit_id": "72512bd577a5e028",
+                            "message": "Updated documentation",
+                            "date": "2025-05-22 07:12:36"
+                        },
+                        {
+                            "commit_id": "44f4c777274f3a85",
+                            "message": "Improved performance",
+                            "date": "2024-09-28 07:12:36"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Brandy Stone",
+            "repositories": [
+                {
+                    "repository_name": "brandystone_mobile-app_1",
+                    "description": "Sample project 1 for Brandy Stone",
+                    "commits": [
+                        {
+                            "commit_id": "7baae66c7293ae56",
+                            "message": "Refactored code",
+                            "date": "2025-09-12 07:12:36"
+                        },
+                        {
+                            "commit_id": "aaaa591215d9283a",
+                            "message": "Updated documentation",
+                            "date": "2025-08-15 07:12:36"
+                        },
+                        {
+                            "commit_id": "c4f41430717f45c7",
+                            "message": "Updated documentation",
+                            "date": "2025-08-29 07:12:36"
+                        },
+                        {
+                            "commit_id": "4f83e838bb199fba",
+                            "message": "Updated documentation",
+                            "date": "2025-06-04 07:12:36"
+                        },
+                        {
+                            "commit_id": "5f0bc9b7f030a350",
+                            "message": "Fixed bug",
+                            "date": "2025-09-15 07:12:36"
+                        },
+                        {
+                            "commit_id": "f18d2401864ef452",
+                            "message": "Added new feature",
+                            "date": "2025-02-19 07:12:36"
+                        },
+                        {
+                            "commit_id": "bb34c1561b71fc95",
+                            "message": "Improved performance",
+                            "date": "2025-07-20 07:12:36"
+                        },
+                        {
+                            "commit_id": "bd6c72c95efe5252",
+                            "message": "Improved performance",
+                            "date": "2025-02-16 07:12:36"
+                        }
+                    ]
+                },
+                {
+                    "repository_name": "brandystone_data-visualization_2",
+                    "description": "Sample project 2 for Brandy Stone",
+                    "commits": [
+                        {
+                            "commit_id": "ebc39b9b968399f5",
+                            "message": "Improved performance",
+                            "date": "2025-08-26 07:12:36"
+                        },
+                        {
+                            "commit_id": "a9eebeef761dfb91",
+                            "message": "Added new feature",
+                            "date": "2025-01-14 07:12:36"
+                        },
+                        {
+                            "commit_id": "c5717b8b449dfd1e",
+                            "message": "Updated documentation",
+                            "date": "2025-04-03 07:12:36"
+                        },
+                        {
+                            "commit_id": "5a9258db9324193a",
+                            "message": "Refactored code",
+                            "date": "2024-12-07 07:12:36"
+                        },
+                        {
+                            "commit_id": "a2487f5c69ef17d0",
+                            "message": "Initial commit",
+                            "date": "2025-04-12 07:12:36"
+                        },
+                        {
+                            "commit_id": "e541a765189fade",
+                            "message": "Added new feature",
+                            "date": "2025-07-07 07:12:36"
+                        },
+                        {
+                            "commit_id": "ca65090a7a530769",
+                            "message": "Fixed bug",
+                            "date": "2025-06-03 07:12:36"
+                        },
+                        {
+                            "commit_id": "eb57ded1171ebd98",
+                            "message": "Added new feature",
+                            "date": "2024-11-03 07:12:36"
+                        },
+                        {
+                            "commit_id": "856074ff1b020a88",
+                            "message": "Fixed bug",
+                            "date": "2024-11-12 07:12:36"
+                        }
+                    ]
+                },
+                {
+                    "repository_name": "brandystone_mobile-app_3",
+                    "description": "Sample project 3 for Brandy Stone",
+                    "commits": [
+                        {
+                            "commit_id": "6418ff083cdfe41e",
+                            "message": "Updated documentation",
+                            "date": "2025-06-26 07:12:36"
+                        },
+                        {
+                            "commit_id": "e96c9a17e1379fc0",
+                            "message": "Improved performance",
+                            "date": "2025-05-14 07:12:36"
+                        },
+                        {
+                            "commit_id": "da2144ae6a969913",
+                            "message": "Fixed bug",
+                            "date": "2024-10-25 07:12:36"
+                        },
+                        {
+                            "commit_id": "fe418c7cfa397224",
+                            "message": "Initial commit",
+                            "date": "2025-01-28 07:12:36"
+                        },
+                        {
+                            "commit_id": "bc66724150225943",
+                            "message": "Updated documentation",
+                            "date": "2024-12-30 07:12:36"
+                        },
+                        {
+                            "commit_id": "7e820af1dc628463",
+                            "message": "Fixed bug",
+                            "date": "2024-12-01 07:12:36"
+                        },
+                        {
+                            "commit_id": "b8178455552d918f",
+                            "message": "Added new feature",
+                            "date": "2024-11-13 07:12:36"
+                        },
+                        {
+                            "commit_id": "d96d84ced11cb02f",
+                            "message": "Improved performance",
+                            "date": "2025-04-23 07:12:36"
+                        },
+                        {
+                            "commit_id": "dfa2b0738222a19c",
+                            "message": "Improved performance",
+                            "date": "2024-12-20 07:12:36"
+                        },
+                        {
+                            "commit_id": "9e0e75c1e8830570",
+                            "message": "Improved performance",
+                            "date": "2025-05-01 07:12:36"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Jessica Clark",
+            "repositories": [
+                {
+                    "repository_name": "jessicaclark_webapp_1",
+                    "description": "Sample project 1 for Jessica Clark",
+                    "commits": [
+                        {
+                            "commit_id": "3c8de48eb0a7ffd2",
+                            "message": "Fixed bug",
+                            "date": "2025-06-05 07:12:36"
+                        },
+                        {
+                            "commit_id": "eaeee3455a07642a",
+                            "message": "Improved performance",
+                            "date": "2025-04-25 07:12:36"
+                        },
+                        {
+                            "commit_id": "a962ae644adf4967",
+                            "message": "Added new feature",
+                            "date": "2024-12-16 07:12:36"
+                        },
+                        {
+                            "commit_id": "9d8689bc77e8898",
+                            "message": "Refactored code",
+                            "date": "2025-02-09 07:12:36"
+                        },
+                        {
+                            "commit_id": "b9070958c0573ad8",
+                            "message": "Fixed bug",
+                            "date": "2025-06-30 07:12:36"
+                        },
+                        {
+                            "commit_id": "cf8b3bad9bb90d8e",
+                            "message": "Refactored code",
+                            "date": "2025-08-16 07:12:36"
+                        }
+                    ]
+                },
+                {
+                    "repository_name": "jessicaclark_machine-learning_2",
+                    "description": "Sample project 2 for Jessica Clark",
+                    "commits": [
+                        {
+                            "commit_id": "b82200e57b440248",
+                            "message": "Added new feature",
+                            "date": "2025-05-30 07:12:36"
+                        },
+                        {
+                            "commit_id": "6f12ef00bae2f4f0",
+                            "message": "Initial commit",
+                            "date": "2025-07-31 07:12:36"
+                        },
+                        {
+                            "commit_id": "9d4ad3facc23f544",
+                            "message": "Added new feature",
+                            "date": "2025-06-17 07:12:36"
+                        },
+                        {
+                            "commit_id": "37fbe75fc62300c2",
+                            "message": "Added new feature",
+                            "date": "2025-05-07 07:12:36"
+                        },
+                        {
+                            "commit_id": "6c413043d956bc0",
+                            "message": "Added new feature",
+                            "date": "2024-12-16 07:12:36"
+                        },
+                        {
+                            "commit_id": "4c8ee6a6b180e2f1",
+                            "message": "Fixed bug",
+                            "date": "2024-11-15 07:12:36"
+                        }
+                    ]
+                },
+                {
+                    "repository_name": "jessicaclark_mobile-app_3",
+                    "description": "Sample project 3 for Jessica Clark",
+                    "commits": [
+                        {
+                            "commit_id": "d35a235a0ea16a9c",
+                            "message": "Added new feature",
+                            "date": "2024-12-23 07:12:36"
+                        },
+                        {
+                            "commit_id": "2aa211c498532737",
+                            "message": "Improved performance",
+                            "date": "2025-03-13 07:12:36"
+                        },
+                        {
+                            "commit_id": "9b445609855ef51f",
+                            "message": "Updated documentation",
+                            "date": "2025-03-28 07:12:36"
+                        },
+                        {
+                            "commit_id": "c04d1b8337db06e2",
+                            "message": "Improved performance",
+                            "date": "2024-10-03 07:12:36"
+                        },
+                        {
+                            "commit_id": "6a25e62cfe740fea",
+                            "message": "Fixed bug",
+                            "date": "2025-09-15 07:12:36"
+                        },
+                        {
+                            "commit_id": "35673d289fc20595",
+                            "message": "Refactored code",
+                            "date": "2024-10-26 07:12:36"
+                        },
+                        {
+                            "commit_id": "47235282ff42e415",
+                            "message": "Initial commit",
+                            "date": "2025-02-03 07:12:36"
+                        },
+                        {
+                            "commit_id": "c93953557357643b",
+                            "message": "Improved performance",
+                            "date": "2025-08-17 07:12:36"
+                        },
+                        {
+                            "commit_id": "72ee79c485aa489b",
+                            "message": "Fixed bug",
+                            "date": "2025-09-11 07:12:36"
+                        },
+                        {
+                            "commit_id": "9c3a7f8967d8b453",
+                            "message": "Fixed bug",
+                            "date": "2024-10-21 07:12:36"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Jennifer Lynch",
+            "repositories": [
+                {
+                    "repository_name": "jenniferlynch_webapp_1",
+                    "description": "Sample project 1 for Jennifer Lynch",
+                    "commits": [
+                        {
+                            "commit_id": "a84e79060bc5e644",
+                            "message": "Improved performance",
+                            "date": "2024-12-05 07:12:36"
+                        },
+                        {
+                            "commit_id": "f2313f98e9195d98",
+                            "message": "Fixed bug",
+                            "date": "2025-04-08 07:12:36"
+                        },
+                        {
+                            "commit_id": "9ea84e5cef005f60",
+                            "message": "Updated documentation",
+                            "date": "2025-08-07 07:12:36"
+                        },
+                        {
+                            "commit_id": "52cc1314fba453fc",
+                            "message": "Added new feature",
+                            "date": "2025-04-10 07:12:36"
+                        },
+                        {
+                            "commit_id": "217806886dac0161",
+                            "message": "Refactored code",
+                            "date": "2025-03-03 07:12:36"
+                        }
+                    ]
+                },
+                {
+                    "repository_name": "jenniferlynch_machine-learning_2",
+                    "description": "Sample project 2 for Jennifer Lynch",
+                    "commits": [
+                        {
+                            "commit_id": "55191225b541fc54",
+                            "message": "Refactored code",
+                            "date": "2025-03-28 07:12:36"
+                        },
+                        {
+                            "commit_id": "a14d3b20c19ffc0b",
+                            "message": "Improved performance",
+                            "date": "2025-06-20 07:12:36"
+                        },
+                        {
+                            "commit_id": "85a8b99a9980411f",
+                            "message": "Initial commit",
+                            "date": "2024-12-02 07:12:36"
+                        },
+                        {
+                            "commit_id": "40f8ffbd2d1c3b98",
+                            "message": "Added new feature",
+                            "date": "2024-11-30 07:12:36"
+                        }
+                    ]
+                },
+                {
+                    "repository_name": "jenniferlynch_webapp_3",
+                    "description": "Sample project 3 for Jennifer Lynch",
+                    "commits": [
+                        {
+                            "commit_id": "78d105d5c37bc4f",
+                            "message": "Added new feature",
+                            "date": "2024-09-23 07:12:36"
+                        },
+                        {
+                            "commit_id": "b872e86a4c99d2cf",
+                            "message": "Refactored code",
+                            "date": "2025-09-08 07:12:36"
+                        },
+                        {
+                            "commit_id": "1f13087f14e4b755",
+                            "message": "Updated documentation",
+                            "date": "2025-01-29 07:12:36"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Robert Johnson",
+            "repositories": [
+                {
+                    "repository_name": "robertjohnson_mobile-app_1",
+                    "description": "Sample project 1 for Robert Johnson",
+                    "commits": [
+                        {
+                            "commit_id": "26d0653a4c99f4b6",
+                            "message": "Added new feature",
+                            "date": "2025-05-05 07:12:36"
+                        },
+                        {
+                            "commit_id": "31b2da1adf3363cd",
+                            "message": "Fixed bug",
+                            "date": "2025-07-17 07:12:36"
+                        },
+                        {
+                            "commit_id": "af30f33499f471fa",
+                            "message": "Fixed bug",
+                            "date": "2024-12-06 07:12:36"
+                        },
+                        {
+                            "commit_id": "19464ea44b53ff63",
+                            "message": "Added new feature",
+                            "date": "2025-06-15 07:12:36"
+                        },
+                        {
+                            "commit_id": "3f434cbb7570407f",
+                            "message": "Initial commit",
+                            "date": "2024-12-01 07:12:36"
+                        }
+                    ]
+                },
+                {
+                    "repository_name": "robertjohnson_data-visualization_2",
+                    "description": "Sample project 2 for Robert Johnson",
+                    "commits": [
+                        {
+                            "commit_id": "7fe8b16147af20db",
+                            "message": "Refactored code",
+                            "date": "2025-02-15 07:12:36"
+                        },
+                        {
+                            "commit_id": "72e7054f431a06a4",
+                            "message": "Added new feature",
+                            "date": "2025-02-21 07:12:36"
+                        },
+                        {
+                            "commit_id": "7fe0e1be6b687895",
+                            "message": "Fixed bug",
+                            "date": "2025-03-06 07:12:36"
+                        },
+                        {
+                            "commit_id": "523c04c4c2b7c76",
+                            "message": "Updated documentation",
+                            "date": "2025-03-16 07:12:36"
+                        },
+                        {
+                            "commit_id": "1ae8db474a823d37",
+                            "message": "Added new feature",
+                            "date": "2025-05-19 07:12:36"
+                        }
+                    ]
+                },
+                {
+                    "repository_name": "robertjohnson_webapp_3",
+                    "description": "Sample project 3 for Robert Johnson",
+                    "commits": [
+                        {
+                            "commit_id": "5e7655e7e6888368",
+                            "message": "Updated documentation",
+                            "date": "2025-06-06 07:12:36"
+                        },
+                        {
+                            "commit_id": "964f567bc85bc3b2",
+                            "message": "Added new feature",
+                            "date": "2025-05-16 07:12:36"
+                        },
+                        {
+                            "commit_id": "aa9a0fb7e554630f",
+                            "message": "Improved performance",
+                            "date": "2025-02-07 07:12:36"
+                        },
+                        {
+                            "commit_id": "fbf6290262e907c2",
+                            "message": "Improved performance",
+                            "date": "2025-02-02 07:12:36"
+                        },
+                        {
+                            "commit_id": "32e2ad43c604addc",
+                            "message": "Improved performance",
+                            "date": "2024-11-19 07:12:36"
+                        },
+                        {
+                            "commit_id": "d31e8cd307e6399c",
+                            "message": "Fixed bug",
+                            "date": "2025-05-09 07:12:36"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Robert Bishop",
+            "repositories": [
+                {
+                    "repository_name": "robertbishop_api-service_1",
+                    "description": "Sample project 1 for Robert Bishop",
+                    "commits": [
+                        {
+                            "commit_id": "fa7f2231cb2227d4",
+                            "message": "Added new feature",
+                            "date": "2024-12-04 07:12:36"
+                        },
+                        {
+                            "commit_id": "b4fc95581e57b91",
+                            "message": "Added new feature",
+                            "date": "2024-12-19 07:12:36"
+                        },
+                        {
+                            "commit_id": "f63dd077c6d4995c",
+                            "message": "Added new feature",
+                            "date": "2025-05-03 07:12:36"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Jonathan Jackson",
+            "repositories": [
+                {
+                    "repository_name": "jonathanjackson_mobile-app_1",
+                    "description": "Sample project 1 for Jonathan Jackson",
+                    "commits": [
+                        {
+                            "commit_id": "82b62f43c38f7031",
+                            "message": "Refactored code",
+                            "date": "2024-10-10 07:12:36"
+                        },
+                        {
+                            "commit_id": "b6bdb2b87e2bb23d",
+                            "message": "Initial commit",
+                            "date": "2025-02-11 07:12:36"
+                        },
+                        {
+                            "commit_id": "80d928f4d862af0c",
+                            "message": "Updated documentation",
+                            "date": "2025-06-10 07:12:36"
+                        },
+                        {
+                            "commit_id": "3368326b88c7c7dd",
+                            "message": "Added new feature",
+                            "date": "2025-04-15 07:12:36"
+                        },
+                        {
+                            "commit_id": "c4a329487c3e268d",
+                            "message": "Fixed bug",
+                            "date": "2025-07-22 07:12:36"
+                        }
+                    ]
+                },
+                {
+                    "repository_name": "jonathanjackson_mobile-app_2",
+                    "description": "Sample project 2 for Jonathan Jackson",
+                    "commits": [
+                        {
+                            "commit_id": "f44d4f40e819fb27",
+                            "message": "Improved performance",
+                            "date": "2024-10-27 07:12:36"
+                        },
+                        {
+                            "commit_id": "de02292bca3f91b6",
+                            "message": "Added new feature",
+                            "date": "2025-05-07 07:12:36"
+                        },
+                        {
+                            "commit_id": "9b5bdbbe18cc597d",
+                            "message": "Fixed bug",
+                            "date": "2025-05-07 07:12:36"
+                        },
+                        {
+                            "commit_id": "ce9807a4dae152c4",
+                            "message": "Improved performance",
+                            "date": "2025-04-06 07:12:36"
+                        },
+                        {
+                            "commit_id": "3102e804c5940a2b",
+                            "message": "Improved performance",
+                            "date": "2025-02-15 07:12:36"
+                        },
+                        {
+                            "commit_id": "48e68e174d0bc497",
+                            "message": "Fixed bug",
+                            "date": "2025-05-12 07:12:36"
+                        }
+                    ]
+                },
+                {
+                    "repository_name": "jonathanjackson_machine-learning_3",
+                    "description": "Sample project 3 for Jonathan Jackson",
+                    "commits": [
+                        {
+                            "commit_id": "51c667dedaa8d6f7",
+                            "message": "Improved performance",
+                            "date": "2025-05-07 07:12:36"
+                        },
+                        {
+                            "commit_id": "17ed7b7364197e14",
+                            "message": "Updated documentation",
+                            "date": "2024-10-31 07:12:36"
+                        },
+                        {
+                            "commit_id": "b8f4f37e9c749d8",
+                            "message": "Updated documentation",
+                            "date": "2024-11-19 07:12:36"
+                        },
+                        {
+                            "commit_id": "79ee3daf4f95ae2b",
+                            "message": "Initial commit",
+                            "date": "2025-01-10 07:12:36"
+                        },
+                        {
+                            "commit_id": "473a695b02599c0e",
+                            "message": "Initial commit",
+                            "date": "2025-06-29 07:12:36"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Hunter Harper",
+            "repositories": [
+                {
+                    "repository_name": "hunterharper_mobile-app_1",
+                    "description": "Sample project 1 for Hunter Harper",
+                    "commits": [
+                        {
+                            "commit_id": "34e272af6537500a",
+                            "message": "Fixed bug",
+                            "date": "2025-08-28 07:12:36"
+                        },
+                        {
+                            "commit_id": "6d5735e48815c174",
+                            "message": "Initial commit",
+                            "date": "2024-12-16 07:12:36"
+                        },
+                        {
+                            "commit_id": "fdfb126941e1db2",
+                            "message": "Updated documentation",
+                            "date": "2024-12-18 07:12:36"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Monica Green",
+            "repositories": [
+                {
+                    "repository_name": "monicagreen_api-service_1",
+                    "description": "Sample project 1 for Monica Green",
+                    "commits": [
+                        {
+                            "commit_id": "687ee6a7c0caf6f0",
+                            "message": "Added new feature",
+                            "date": "2025-04-03 07:12:36"
+                        },
+                        {
+                            "commit_id": "e47236b6135d3017",
+                            "message": "Initial commit",
+                            "date": "2024-09-19 07:12:36"
+                        },
+                        {
+                            "commit_id": "cf252e197640b1d5",
+                            "message": "Fixed bug",
+                            "date": "2024-12-28 07:12:36"
+                        },
+                        {
+                            "commit_id": "252b77f787d60c0f",
+                            "message": "Updated documentation",
+                            "date": "2024-11-06 07:12:36"
+                        }
+                    ]
+                },
+                {
+                    "repository_name": "monicagreen_api-service_2",
+                    "description": "Sample project 2 for Monica Green",
+                    "commits": [
+                        {
+                            "commit_id": "172ffab4dcacfbef",
+                            "message": "Updated documentation",
+                            "date": "2024-11-05 07:12:36"
+                        },
+                        {
+                            "commit_id": "cc467a894980df41",
+                            "message": "Refactored code",
+                            "date": "2025-09-05 07:12:36"
+                        },
+                        {
+                            "commit_id": "eef091763520c55a",
+                            "message": "Updated documentation",
+                            "date": "2025-06-11 07:12:36"
+                        },
+                        {
+                            "commit_id": "ce33ee51c66e6a9d",
+                            "message": "Refactored code",
+                            "date": "2025-02-08 07:12:36"
+                        }
+                    ]
+                },
+                {
+                    "repository_name": "monicagreen_mobile-app_3",
+                    "description": "Sample project 3 for Monica Green",
+                    "commits": [
+                        {
+                            "commit_id": "51fdc7e66f80706",
+                            "message": "Initial commit",
+                            "date": "2024-11-24 07:12:36"
+                        },
+                        {
+                            "commit_id": "8af8a51db40c0fbd",
+                            "message": "Improved performance",
+                            "date": "2025-05-21 07:12:36"
+                        },
+                        {
+                            "commit_id": "24bfbbdf99a03962",
+                            "message": "Updated documentation",
+                            "date": "2025-05-01 07:12:36"
+                        },
+                        {
+                            "commit_id": "6b722f1c5dad3f7f",
+                            "message": "Refactored code",
+                            "date": "2025-03-19 07:12:36"
+                        },
+                        {
+                            "commit_id": "b84cd5c5811dce7f",
+                            "message": "Improved performance",
+                            "date": "2025-02-15 07:12:36"
+                        },
+                        {
+                            "commit_id": "d6f796ccbb5d2b80",
+                            "message": "Added new feature",
+                            "date": "2024-12-05 07:12:36"
+                        },
+                        {
+                            "commit_id": "2f573bb5209f2de3",
+                            "message": "Updated documentation",
+                            "date": "2025-06-06 07:12:36"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Jennifer Robinson",
+            "repositories": [
+                {
+                    "repository_name": "jenniferrobinson_api-service_1",
+                    "description": "Sample project 1 for Jennifer Robinson",
+                    "commits": [
+                        {
+                            "commit_id": "dc7f464c861a27ad",
+                            "message": "Refactored code",
+                            "date": "2024-12-04 07:12:36"
+                        },
+                        {
+                            "commit_id": "d6e43d6c6c0d41b9",
+                            "message": "Added new feature",
+                            "date": "2025-07-18 07:12:36"
+                        },
+                        {
+                            "commit_id": "5638c02a55ac1644",
+                            "message": "Updated documentation",
+                            "date": "2025-06-29 07:12:36"
+                        },
+                        {
+                            "commit_id": "d965933507141c81",
+                            "message": "Initial commit",
+                            "date": "2025-02-25 07:12:36"
+                        }
+                    ]
+                },
+                {
+                    "repository_name": "jenniferrobinson_webapp_2",
+                    "description": "Sample project 2 for Jennifer Robinson",
+                    "commits": [
+                        {
+                            "commit_id": "9b353004438c9ddf",
+                            "message": "Fixed bug",
+                            "date": "2025-08-18 07:12:36"
+                        },
+                        {
+                            "commit_id": "181b8d61f7f44d37",
+                            "message": "Fixed bug",
+                            "date": "2025-05-22 07:12:36"
+                        },
+                        {
+                            "commit_id": "aa269d234631c530",
+                            "message": "Improved performance",
+                            "date": "2024-11-30 07:12:36"
+                        },
+                        {
+                            "commit_id": "e04b74aca4bca2e5",
+                            "message": "Updated documentation",
+                            "date": "2025-06-19 07:12:36"
+                        },
+                        {
+                            "commit_id": "edf31e61e26b198d",
+                            "message": "Updated documentation",
+                            "date": "2025-05-20 07:12:36"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Billy Ford",
+            "repositories": [
+                {
+                    "repository_name": "billyford_api-service_1",
+                    "description": "Sample project 1 for Billy Ford",
+                    "commits": [
+                        {
+                            "commit_id": "9ac3b417fac03f90",
+                            "message": "Initial commit",
+                            "date": "2025-09-15 07:12:36"
+                        },
+                        {
+                            "commit_id": "d33a8c0bdd9fecb9",
+                            "message": "Fixed bug",
+                            "date": "2025-07-04 07:12:36"
+                        },
+                        {
+                            "commit_id": "aa69616a9ff745a",
+                            "message": "Added new feature",
+                            "date": "2024-11-19 07:12:36"
+                        },
+                        {
+                            "commit_id": "21b0c9b1b384279e",
+                            "message": "Added new feature",
+                            "date": "2025-06-29 07:12:36"
+                        },
+                        {
+                            "commit_id": "d4f49f9c0756d92",
+                            "message": "Initial commit",
+                            "date": "2025-01-17 07:12:36"
+                        },
+                        {
+                            "commit_id": "e81905a8d5de98c1",
+                            "message": "Refactored code",
+                            "date": "2024-11-19 07:12:36"
+                        }
+                    ]
+                },
+                {
+                    "repository_name": "billyford_data-visualization_2",
+                    "description": "Sample project 2 for Billy Ford",
+                    "commits": [
+                        {
+                            "commit_id": "adffb67437c43aac",
+                            "message": "Improved performance",
+                            "date": "2025-06-05 07:12:36"
+                        },
+                        {
+                            "commit_id": "97fa8d3e21d5fe85",
+                            "message": "Added new feature",
+                            "date": "2024-09-18 07:12:36"
+                        },
+                        {
+                            "commit_id": "5bca35fdc6256561",
+                            "message": "Improved performance",
+                            "date": "2025-08-14 07:12:36"
+                        },
+                        {
+                            "commit_id": "2a6a5be22b1233f5",
+                            "message": "Updated documentation",
+                            "date": "2025-07-02 07:12:36"
+                        },
+                        {
+                            "commit_id": "36eb3ea18a53f711",
+                            "message": "Added new feature",
+                            "date": "2025-01-13 07:12:36"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Patricia Marsh",
+            "repositories": [
+                {
+                    "repository_name": "patriciamarsh_data-visualization_1",
+                    "description": "Sample project 1 for Patricia Marsh",
+                    "commits": [
+                        {
+                            "commit_id": "9af4df178a8e1418",
+                            "message": "Refactored code",
+                            "date": "2025-03-19 07:12:36"
+                        },
+                        {
+                            "commit_id": "b3a9b2e398cea351",
+                            "message": "Improved performance",
+                            "date": "2024-12-13 07:12:36"
+                        },
+                        {
+                            "commit_id": "9fe0171f7bd5e351",
+                            "message": "Refactored code",
+                            "date": "2025-09-13 07:12:36"
+                        },
+                        {
+                            "commit_id": "f95200b9531cf7e",
+                            "message": "Added new feature",
+                            "date": "2025-06-19 07:12:36"
+                        },
+                        {
+                            "commit_id": "7006733c4c032cb8",
+                            "message": "Initial commit",
+                            "date": "2025-07-13 07:12:36"
+                        },
+                        {
+                            "commit_id": "f6cebd3d37e8ede1",
+                            "message": "Added new feature",
+                            "date": "2025-04-27 07:12:36"
+                        },
+                        {
+                            "commit_id": "871a9df79a1b5951",
+                            "message": "Initial commit",
+                            "date": "2025-08-09 07:12:36"
+                        },
+                        {
+                            "commit_id": "2482b021cb1d7b9c",
+                            "message": "Fixed bug",
+                            "date": "2025-02-08 07:12:36"
+                        }
+                    ]
+                },
+                {
+                    "repository_name": "patriciamarsh_webapp_2",
+                    "description": "Sample project 2 for Patricia Marsh",
+                    "commits": [
+                        {
+                            "commit_id": "e7055fb8041d5d9c",
+                            "message": "Fixed bug",
+                            "date": "2025-08-11 07:12:36"
+                        },
+                        {
+                            "commit_id": "a71ac6c7f897a7f2",
+                            "message": "Improved performance",
+                            "date": "2025-01-31 07:12:36"
+                        },
+                        {
+                            "commit_id": "e5a4731bbdd028fc",
+                            "message": "Initial commit",
+                            "date": "2024-09-18 07:12:36"
+                        },
+                        {
+                            "commit_id": "d0481ae6d4fcab0f",
+                            "message": "Fixed bug",
+                            "date": "2025-01-23 07:12:36"
+                        },
+                        {
+                            "commit_id": "261ff29770254075",
+                            "message": "Refactored code",
+                            "date": "2025-08-14 07:12:36"
+                        }
+                    ]
+                },
+                {
+                    "repository_name": "patriciamarsh_data-visualization_3",
+                    "description": "Sample project 3 for Patricia Marsh",
+                    "commits": [
+                        {
+                            "commit_id": "becce32bb6dd578",
+                            "message": "Fixed bug",
+                            "date": "2024-09-28 07:12:36"
+                        },
+                        {
+                            "commit_id": "47969c9ae4e80607",
+                            "message": "Refactored code",
+                            "date": "2024-09-28 07:12:36"
+                        },
+                        {
+                            "commit_id": "5af357b88575d34a",
+                            "message": "Refactored code",
+                            "date": "2024-09-27 07:12:36"
+                        },
+                        {
+                            "commit_id": "49dc7efca5cb27c4",
+                            "message": "Fixed bug",
+                            "date": "2025-05-10 07:12:36"
+                        },
+                        {
+                            "commit_id": "f12b2f0a5cdaccd2",
+                            "message": "Fixed bug",
+                            "date": "2024-09-30 07:12:36"
+                        },
+                        {
+                            "commit_id": "869b1e1b28c4e38f",
+                            "message": "Added new feature",
+                            "date": "2025-03-07 07:12:36"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Monica Cooper",
+            "repositories": [
+                {
+                    "repository_name": "monicacooper_api-service_1",
+                    "description": "Sample project 1 for Monica Cooper",
+                    "commits": [
+                        {
+                            "commit_id": "2e578fd2b6d13c6a",
+                            "message": "Refactored code",
+                            "date": "2025-07-30 07:12:36"
+                        },
+                        {
+                            "commit_id": "df5565e33e856927",
+                            "message": "Fixed bug",
+                            "date": "2025-01-03 07:12:36"
+                        },
+                        {
+                            "commit_id": "b94ddfc6bc4867a6",
+                            "message": "Initial commit",
+                            "date": "2024-12-19 07:12:36"
+                        },
+                        {
+                            "commit_id": "bcfd796a50da51a",
+                            "message": "Updated documentation",
+                            "date": "2024-09-30 07:12:36"
+                        },
+                        {
+                            "commit_id": "9129135d1f463099",
+                            "message": "Improved performance",
+                            "date": "2025-02-02 07:12:36"
+                        },
+                        {
+                            "commit_id": "209ecfabba8b038c",
+                            "message": "Improved performance",
+                            "date": "2025-03-24 07:12:36"
+                        },
+                        {
+                            "commit_id": "db1747198cd40868",
+                            "message": "Fixed bug",
+                            "date": "2024-12-19 07:12:36"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "Nathaniel Martinez",
+            "repositories": [
+                {
+                    "repository_name": "nathanielmartinez_webapp_1",
+                    "description": "Sample project 1 for Nathaniel Martinez",
+                    "commits": [
+                        {
+                            "commit_id": "a17e70240279bba5",
+                            "message": "Added new feature",
+                            "date": "2025-08-21 07:12:36"
+                        },
+                        {
+                            "commit_id": "558cee0571d59915",
+                            "message": "Refactored code",
+                            "date": "2025-04-19 07:12:36"
+                        },
+                        {
+                            "commit_id": "b8145c0b0f1ba7f4",
+                            "message": "Updated documentation",
+                            "date": "2025-06-13 07:12:36"
+                        },
+                        {
+                            "commit_id": "f6d6278789ee94a0",
+                            "message": "Fixed bug",
+                            "date": "2024-12-17 07:12:36"
+                        },
+                        {
+                            "commit_id": "359b9510f6aef781",
+                            "message": "Initial commit",
+                            "date": "2024-09-22 07:12:36"
+                        },
+                        {
+                            "commit_id": "bba961aac71a1057",
+                            "message": "Updated documentation",
+                            "date": "2025-06-10 07:12:36"
+                        },
+                        {
+                            "commit_id": "ca505af8fc0847b8",
+                            "message": "Initial commit",
+                            "date": "2024-12-11 07:12:36"
+                        },
+                        {
+                            "commit_id": "b6ace8a51d8a5ed7",
+                            "message": "Fixed bug",
+                            "date": "2025-09-09 07:12:36"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
